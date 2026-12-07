@@ -32,19 +32,11 @@
             </a>
             <span class="hero-label">AI / Multi-Agent System / EdTech</span>
             <h1>CodeFill - AI 기반 적응형 코딩 학습 플랫폼</h1>
-            <p class="subtitle">
-                12개 LLM Agent가 협업하는 Multi-Agent 오케스트레이션 시스템.
-                4가지 문제 유형, RAG Hybrid Search, ELO + BKT 학습 분석,
-                농장 기반 게이미피케이션을 통합한 풀스택 AI 교육 서비스.
-            </p>
+            <p class="subtitle">12개 LLM Agent가 협업하는 Multi-Agent 오케스트레이션 시스템. 4가지 문제 유형, RAG Hybrid Search, ELO + BKT 학습 분석, 농장 기반 게이미피케이션을 통합한 풀스택 AI 교육 서비스입니다.</p>
             <div class="project-badges">
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                    2024 - 2025
-                </span>
-                <span class="badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                    Live Service
+                    2025
                 </span>
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
@@ -143,12 +135,7 @@
 
             <div class="info-box">
                 <h4>Project Motivation</h4>
-                <p>
-                    기존 코딩 학습 플랫폼은 "문제 제공 → 정답 확인"의 단순한 흐름에 그칩니다.
-                    CodeFill은 <strong>소크라테스식 교수법</strong>을 적용해 학습자가 스스로 답을 찾아가도록 유도합니다.
-                    다양한 학습 시나리오에는 <strong>Multi-Agent 협업</strong>으로 대응합니다.
-                    <strong>게이미피케이션</strong>으로 학습 동기도 유지합니다.
-                </p>
+                <p>기존 코딩 학습 플랫폼은 "문제 제공 → 정답 확인"의 단순한 흐름에 그칩니다. CodeFill은 <strong>소크라테스식 교수법</strong>을 적용해 학습자가 스스로 답을 찾아가도록 유도합니다. 다양한 학습 시나리오에는 <strong>Multi-Agent 협업</strong>으로 대응하고 <strong>게이미피케이션</strong>으로 학습 동기도 유지합니다.</p>
             </div>
 
             <h3>Core Features</h3>
@@ -157,35 +144,35 @@
                     <div class="arch-number">1</div>
                     <div class="arch-content">
                         <h4>4가지 문제 유형 + AI 튜터링</h4>
-                        <p><strong>빈칸 채우기</strong>(핵심 코드 완성), <strong>퍼즐</strong>(코드 블록 정렬), <strong>1대1 대화형</strong>(AI 튜터와 단계별 학습), <strong>직접 구현</strong>(처음부터 코딩). 각 유형별 전문 Agent가 힌트와 피드백 제공.</p>
+                        <p><strong>빈칸 채우기</strong>(핵심 코드 완성), <strong>퍼즐</strong>(코드 블록 정렬), <strong>1대1 대화형</strong>(AI 튜터와 단계별 학습), <strong>직접 구현</strong>(처음부터 코딩). 유형마다 전문 Agent가 힌트와 피드백을 제공합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">2</div>
                     <div class="arch-content">
                         <h4>Multi-Agent Orchestration (12 Agents)</h4>
-                        <p>Intent 분류, 문제 생성(CodeGen), 유형별 변환(Blank/Puzzle/Guided), 사용자 풀이 기반 힌트, 코드 검증, 피드백 분석 등 전문화된 Agent들이 OpenRouter로 작업에 맞는 LLM(Gemini/GPT-4o-mini)을 선택해 협업.</p>
+                        <p>Intent 분류, 문제 생성(CodeGen), 유형별 변환(Blank/Puzzle/Guided), 사용자 풀이 기반 힌트, 코드 검증, 피드백 분석 등 전문화된 Agent들이 OpenRouter로 작업에 맞는 LLM(Gemini/GPT-4o-mini)을 선택해 협업합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">3</div>
                     <div class="arch-content">
                         <h4>RAG Hybrid Search + CodeGen Fallback</h4>
-                        <p>pgvector 기반 Vector Search + 메타데이터 필터링의 Hybrid Search. 유사도 0.30 미만 시 Claude Sonnet이 참고 문제를 분석하여 새 문제 즉시 생성.</p>
+                        <p>pgvector 기반 Vector Search + 메타데이터 필터링의 Hybrid Search. 유사도가 0.30 미만이면 Gemini 3 Pro가 참고 문제를 분석해 새 문제를 즉시 생성합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">4</div>
                     <div class="arch-content">
                         <h4>ELO + BKT 학습 분석</h4>
-                        <p>문제 풀이 성능 기반 <strong>ELO 레이팅</strong>(600~1600)과 <strong>Bayesian Knowledge Tracing</strong>으로 스킬별 숙달도 추적. 약점 분석 및 맞춤형 문제 추천.</p>
+                        <p>문제 풀이 성능 기반 <strong>ELO 레이팅</strong>(600~1600)과 <strong>Bayesian Knowledge Tracing</strong>으로 스킬별 숙달도를 추적합니다. 약점을 분석해 그에 맞는 문제를 추천합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">5</div>
                     <div class="arch-content">
                         <h4>농장 기반 게이미피케이션</h4>
-                        <p>문제 풀이로 씨앗/골드 획득 → 농장 아이템 구매 및 배치. 30+ 뱃지, 일일 미션, 주간 챌린지, 레벨 시스템, 친구 랭킹으로 학습 동기 부여.</p>
+                        <p>문제 풀이로 씨앗/골드 획득 → 농장 아이템 구매 및 배치. 30+ 뱃지, 일일 미션, 주간 챌린지, 레벨 시스템, 친구 랭킹으로 학습 동기를 줍니다.</p>
                     </div>
                 </div>
             </div>
@@ -290,7 +277,7 @@
                         <tr>
                             <td><strong>CodeGen Agent</strong></td>
                             <td>Gemini 3 Pro</td>
-                            <td>RAG 실패 시 참고 문제 분석 후 새로운 창의적 문제 생성</td>
+                            <td>RAG 실패 시 참고 문제 분석 후 새 문제 생성</td>
                         </tr>
                         <tr>
                             <td><strong>Blank Problem Agent</strong></td>
@@ -414,11 +401,7 @@
             </p>
 
             <h3>4. AI Coach 약점 분석 시스템</h3>
-            <p>
-                <strong>ELO 레이팅</strong>으로 전체 실력을 수치화하고
-                <strong>Bayesian Knowledge Tracing</strong>으로 26개 토픽별 숙달도를 추적합니다.
-                AI Coach가 강점/약점을 분석하여 맞춤형 학습 경로와 개선 액션을 제안합니다.
-            </p>
+            <p><strong>ELO 레이팅</strong>으로 전체 실력을 수치화하고 <strong>Bayesian Knowledge Tracing</strong>으로 26개 토픽별 숙달도를 추적합니다. AI Coach가 강점/약점을 분석해 그에 맞는 학습 경로와 개선 액션을 제안합니다.</p>
 
             <h3>5. 게이미피케이션 시스템</h3>
             <p>
@@ -546,11 +529,11 @@
 
             <h3>Technical Achievements</h3>
             <ul>
-                <li><strong>LangGraph Multi-Agent Orchestration</strong>: Intent Tool 기반 category/action 분류 후 InfoCollection/Discovery/Solving 파이프라인으로 라우팅. 12개 전문 Agent가 협업하여 문제 탐색부터 풀이 지원까지 처리.</li>
-                <li><strong>RAG + CodeGen Hybrid</strong>: pgvector 기반 Hybrid Search(Vector + Metadata) + CodeGen Fallback으로 항상 관련 문제 제공. 10,000+ 문제 DB에서 유사도 0.30 미만 시 새 문제 자동 생성.</li>
-                <li><strong>유형별 코드 변환</strong>: 원본 코드 구조 100% 유지하며 빈칸/퍼즐/대화형으로 자동 변환. 사용자 풀이에 맞춘 힌트 시스템으로 소크라테스식 학습 유도.</li>
-                <li><strong>게이미피케이션 통합</strong>: Phaser.js 기반 농장 시스템, 30+ 뱃지, 일일/주간 미션, 친구 랭킹. 씨앗 드롭률(Common 70%, Rare 25%, Epic 5%)로 보상 기대감 형성.</li>
-                <li><strong>ELO + BKT 분석</strong>: ELO 레이팅(600~1600, K-Factor 동적 조정) + Bayesian Knowledge Tracing(P_T=0.1, P_G=0.2, P_S=0.1)으로 스킬별 숙달도 추적 및 개인화 추천.</li>
+                <li><strong>LangGraph Multi-Agent Orchestration</strong>: Intent Tool 기반으로 category/action을 분류한 뒤 InfoCollection/Discovery/Solving 파이프라인으로 라우팅합니다. 12개 전문 Agent가 협업해 문제 탐색부터 풀이 지원까지 처리합니다.</li>
+                <li><strong>RAG + CodeGen Hybrid</strong>: pgvector 기반 Hybrid Search(Vector + Metadata) + CodeGen Fallback으로 관련 문제를 제공합니다. 10,000+ 문제 DB에서 유사도가 0.30 미만이면 새 문제를 자동 생성합니다.</li>
+                <li><strong>유형별 코드 변환</strong>: 원본 코드 구조를 100% 유지하며 빈칸/퍼즐/대화형으로 자동 변환합니다. 사용자 풀이에 맞춘 힌트 시스템으로 소크라테스식 학습을 유도합니다.</li>
+                <li><strong>게이미피케이션 통합</strong>: Phaser.js 기반 농장 시스템, 30+ 뱃지, 일일/주간 미션, 친구 랭킹. 씨앗 드롭률(Common 70%, Rare 25%, Epic 5%)로 보상을 기대하게 합니다.</li>
+                <li><strong>ELO + BKT 분석</strong>: ELO 레이팅(600~1600, K-Factor 동적 조정) + Bayesian Knowledge Tracing(P_T=0.1, P_G=0.2, P_S=0.1)으로 스킬별 숙달도를 추적하고 개인화 추천을 제공합니다.</li>
             </ul>
 
             <h3>Challenges & Solutions</h3>
@@ -559,48 +542,42 @@
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 코드 구조 유지하며 빈칸 변환</h4>
-                        <p><strong>Solution:</strong> 엄격한 프롬프트 규칙(변수명/매직넘버 빈칸 금지) + AST 기반 후처리 검증. 원본 코드와 diff 비교로 구조 변경 시 재생성.</p>
+                        <p><strong>Solution:</strong> 엄격한 프롬프트 규칙(변수명/매직넘버 빈칸 금지)에 AST 기반 후처리 검증을 더합니다. 원본 코드와 diff를 비교해 구조가 바뀌면 재생성합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 퍼즐 들여쓰기 정확도</h4>
-                        <p><strong>Solution:</strong> 백엔드에서 블록별 정확한 indentation 레벨 계산 후 저장. 프론트엔드는 저장된 값을 신뢰하여 동적 계산 최소화.</p>
+                        <p><strong>Solution:</strong> 백엔드에서 블록별 indentation 레벨을 정확히 계산해 저장합니다. 프론트엔드는 저장된 값을 신뢰해 동적 계산을 최소화합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: LLM 응답 일관성</h4>
-                        <p><strong>Solution:</strong> Pydantic Structured Output으로 JSON 스키마 강제. 실패 시 재시도 + 후처리 Validation. LangSmith로 품질 모니터링.</p>
+                        <p><strong>Solution:</strong> Pydantic Structured Output으로 JSON 스키마를 강제합니다. 실패하면 재시도하고 후처리 Validation도 거칩니다. 품질은 LangSmith로 모니터링합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 10,000+ 문제 검색 성능</h4>
-                        <p><strong>Solution:</strong> pgvector IVFFlat 인덱스(lists=100) + 메타데이터 사전 필터링. Programmers 문제는 별도 임베딩 테이블로 분리하여 용도별 최적화.</p>
+                        <p><strong>Solution:</strong> pgvector IVFFlat 인덱스(lists=100) + 메타데이터 사전 필터링. Programmers 문제는 별도 임베딩 테이블로 분리해 용도별로 최적화합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 실시간 코드 실행 보안</h4>
-                        <p><strong>Solution:</strong> Judge0 Sandbox 격리 환경. 시간(5초)/메모리(256MB) 제한. 네트워크 접근 차단으로 악의적 코드 방지.</p>
+                        <p><strong>Solution:</strong> Judge0 Sandbox 격리 환경. 시간(5초)/메모리(256MB) 제한. 네트워크 접근을 차단해 악의적 코드를 막습니다.</p>
                     </div>
                 </div>
             </div>
 
             <div class="info-box">
                 <h4>Technical Highlights</h4>
-                <p>
-                    <strong>Embedding Caching</strong>: 서버 시작 시 30개 Intent 임베딩 사전 생성, O(1) 조회 성능<br>
-                    <strong>PostgreSQL Cache</strong>: Redis 대신 Supabase PostgreSQL 기반 TTL 캐싱 (추천 5분, 선호도 10분)<br>
-                    <strong>Agentic RAG</strong>: 메타데이터 검색 우선, 필요시 시맨틱 검색 + 조건 완화 재시도<br>
-                    <strong>Edge Case Logging</strong>: EC-D01(의도 파악 실패), EC-D03(선택 범위 초과) 등 코드로 분류해 디버깅<br>
-                    <strong>Dynamic Response</strong>: 모든 응답 노드에서 LLM이 맞춤형 응답 생성
-                </p>
+                <p><strong>Embedding Caching</strong>: 서버 시작 시 30개 Intent 임베딩 사전 생성, O(1) 조회 성능<br> <strong>PostgreSQL Cache</strong>: Redis 대신 Supabase PostgreSQL 기반 TTL 캐싱 (추천 5분, 선호도 10분)<br> <strong>Agentic RAG</strong>: 메타데이터 검색 우선, 필요시 시맨틱 검색 + 조건 완화 재시도<br> <strong>Edge Case Logging</strong>: EC-D01(의도 파악 실패), EC-D03(선택 범위 초과) 등 코드로 분류해 디버깅<br> <strong>Dynamic Response</strong>: 응답 노드마다 LLM이 응답 생성</p>
             </div>
         </div>
     </section>
@@ -610,10 +587,6 @@
         <div class="container">
             <h2>View Project</h2>
             <div class="cta-buttons">
-                <a href="https://codefill.co.kr" class="btn btn-primary" target="_blank">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                    Live Demo
-                </a>
                 <a href="../index.html#projects" class="btn btn-secondary">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
                     Back to Projects

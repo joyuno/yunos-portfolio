@@ -32,11 +32,7 @@
             </a>
             <span class="hero-label">TTS / Voice Cloning</span>
             <h1>Talet - AI 전래동화 낭독</h1>
-            <p class="subtitle">
-                다문화 가정을 위한 AI 음성 전래동화 서비스.
-                XTTS v2 모델 파인튜닝으로 외국인 억양의 한국어 음성을 학습하여
-                부모님 목소리로 아이에게 한국 전래동화를 들려줄 수 있는 보이스 클로닝 기능 구현.
-            </p>
+            <p class="subtitle">다문화 가정을 위한 AI 음성 전래동화 서비스입니다. XTTS v2 모델 파인튜닝으로 외국인 억양의 한국어 음성을 학습시켰습니다. 부모님 목소리로 아이에게 한국 전래동화를 들려줄 수 있도록 보이스 클로닝 기능을 구현했습니다.</p>
             <div class="project-badges">
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
@@ -93,7 +89,7 @@
                 <h4>담당 업무</h4>
                 <p>
                     <strong>데이터</strong>: AIHub 외국인 한국어 발화 데이터 전처리 및 학습 데이터 구축<br>
-                    <strong>모델</strong>: Coqui XTTS v2 모델 다국어(중국어, 영어, 일본어, 태국어, 베트남어) 파인튜닝<br>
+                    <strong>모델</strong>: Coqui XTTS v2를 화자 모국어별(중국어, 영어, 일본어, 태국어, 베트남어) 외국인 한국어 발화로 파인튜닝<br>
                     <strong>서비스</strong>: FastAPI 기반 TTS REST API 서버 개발<br>
                     <strong>최적화</strong>: 한국어 음성 합성 품질 향상을 위한 하이퍼파라미터 튜닝
                 </p>
@@ -152,28 +148,28 @@
                     <div class="arch-number">1</div>
                     <div class="arch-content">
                         <h4>Model Manager (Singleton)</h4>
-                        <p>6개 언어별 파인튜닝 모델을 메모리에 로드하여 관리. GPU 메모리 최적화를 위한 per_process_memory_fraction 설정.</p>
+                        <p>억양별 파인튜닝 모델 5개와 원본 모델을 메모리에 올려 관리합니다. GPU 메모리 최적화를 위해 per_process_memory_fraction을 설정했습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">2</div>
                     <div class="arch-content">
                         <h4>Voice Cloning Engine</h4>
-                        <p>사용자 음성 파일(3-10초)을 Speaker Embedding으로 변환하여 목소리 특성 추출. Zero-shot 방식으로 새로운 텍스트 합성.</p>
+                        <p>사용자 음성 파일(3-10초)을 Speaker Embedding으로 변환해 목소리 특성을 추출합니다. Zero-shot 방식으로 새로운 텍스트를 합성합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">3</div>
                     <div class="arch-content">
                         <h4>Korean Text Processor</h4>
-                        <p>한국어 문장 분할(200자 기준), 문장부호 기반 청킹, 장문 텍스트 처리 및 병합.</p>
+                        <p>한국어 문장을 분할하고(200자 기준) 문장부호 기반 청킹으로 장문 텍스트를 처리한 뒤 병합합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">4</div>
                     <div class="arch-content">
                         <h4>Streaming Synthesis</h4>
-                        <p>AsyncGenerator 기반 실시간 스트리밍으로 긴 동화도 청크 단위로 즉시 재생 가능.</p>
+                        <p>AsyncGenerator 기반 실시간 스트리밍으로 긴 동화도 청크 단위로 즉시 재생할 수 있습니다.</p>
                     </div>
                 </div>
             </div>
@@ -303,12 +299,12 @@
         <div class="container">
             <h2>Key Technical Achievements</h2>
             <ul>
-                <li><strong>Multi-accent Korean TTS</strong>: 5개국 억양의 한국어 음성 합성 모델 구축으로 다문화 가정 맞춤 서비스</li>
+                <li><strong>Multi-accent Korean TTS</strong>: 다문화 가정용 5개국 억양의 한국어 음성 합성 모델 구축</li>
                 <li><strong>Zero-shot Voice Cloning</strong>: 3-10초 음성 샘플만으로 사용자 목소리 복제, 별도 학습 없이 즉시 사용</li>
-                <li><strong>Optimized Korean Synthesis</strong>: 한국어 특화 하이퍼파라미터 튜닝으로 자연스러운 발음과 억양 구현</li>
-                <li><strong>Streaming Architecture</strong>: AsyncGenerator 기반 실시간 스트리밍으로 긴 동화도 버퍼링 없이 재생</li>
+                <li><strong>Optimized Korean Synthesis</strong>: 한국어 발음과 억양에 맞춘 하이퍼파라미터 튜닝</li>
+                <li><strong>Streaming Architecture</strong>: AsyncGenerator 기반 실시간 스트리밍으로 긴 동화를 청크 단위로 재생</li>
                 <li><strong>Role-based Synthesis</strong>: 동화 역할(해설자, 등장인물) 자동 파싱 및 일관된 음성으로 합성</li>
-                <li><strong>Production-ready API</strong>: FastAPI 기반 RESTful API로 iOS 앱과 원활한 연동</li>
+                <li><strong>Production-ready API</strong>: FastAPI 기반 RESTful API로 iOS 앱과 연동</li>
             </ul>
 
             <div class="info-box">

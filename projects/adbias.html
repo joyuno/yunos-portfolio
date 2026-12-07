@@ -61,12 +61,13 @@
                 <strong>ADBIAS (Adjusting Multi-LLM Biases)</strong>는 자동 에세이 채점(AES) 시스템에서
                 여러 LLM의 채점 편향을 정량적으로 측정하고 보정해 평가를 더 공정하고 신뢰성 있게 만드는 Multi-Agent 프레임워크입니다.
             </p>
+            <p><strong>맡은 일:</strong> 5인 팀에서 Meta-LLM 설계와 성능 검증을 맡았습니다.</p>
 
             <div class="info-box">
                 <h4>Problem</h4>
                 <p>
                     기존 단일 LLM 기반 AES 시스템은 모델 고유의 편향 때문에 일관성 없는 평가 결과를 냅니다.
-                    GPT는 중간 점수로 회귀하는 경향이 있고 Claude는 보수적으로 낮은 점수를 부여하는 편입니다.
+                    선행 연구에서 GPT-3.5는 중간 점수로 회귀하는 경향을 보였고 Claude는 보수적으로 낮은 점수를 부여하는 편입니다.
                 </p>
             </div>
 
@@ -121,9 +122,7 @@
     <section class="project-content-section">
         <div class="container">
             <h2>System Architecture</h2>
-            <p>
-                ADBIAS는 3단계 파이프라인으로 구성되며 각 단계에서 모델별 편향을 체계적으로 처리합니다.
-            </p>
+            <p>ADBIAS는 3단계 파이프라인으로 구성되며 각 단계에서 모델별 편향을 처리합니다.</p>
 
             <div class="image-block">
                 <img src="../assets/adbias/adbias_pipeline.png" alt="ADBIAS Pipeline Architecture">
@@ -135,21 +134,21 @@
                     <div class="arch-number">1</div>
                     <div class="arch-content">
                         <h4>Multi-LLM Independent Evaluation</h4>
-                        <p>4개의 LLM(GPT-4o, Claude 3.5, Gemini 2.5, LLaMA 4)이 동일한 에세이를 독립적으로 평가. temperature=0으로 결정적 출력 보장.</p>
+                        <p>4개의 LLM(GPT-4o, Claude 3.5, Gemini 2.5, LLaMA 4)이 동일한 에세이를 독립적으로 평가합니다. 모든 모델의 temperature를 0으로 고정했습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">2</div>
                     <div class="arch-content">
                         <h4>MFRM-based Bias Quantification</h4>
-                        <p>Many-Facet Rasch Model을 적용하여 각 모델의 특성별 채점 엄격도(β)를 통계적으로 측정.</p>
+                        <p>Many-Facet Rasch Model을 적용해 각 모델의 특성별 채점 엄격도(β)를 통계적으로 측정합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">3</div>
                     <div class="arch-content">
                         <h4>Meta-LLM Bias-Aware Aggregation</h4>
-                        <p>Meta-LLM이 원본 에세이, Peer 점수/근거, 편향 메타데이터를 종합하여 최종 점수 생성.</p>
+                        <p>Meta-LLM이 원본 에세이, Peer 점수/근거, 편향 메타데이터를 종합해 최종 점수를 생성합니다.</p>
                     </div>
                 </div>
             </div>
@@ -196,8 +195,7 @@
         <div class="container">
             <h2>MFRM Model</h2>
             <p>
-                Many-Facet Rasch Model (MFRM)을 적용하여 각 모델의 채점 편향을 통계적으로 측정합니다.
-                교육 측정학에서 사용되는 이론적 모델을 LLM 평가에 적용한 최초의 시도입니다.
+                교육 측정학에서 채점자 엄격도를 추정하는 Many-Facet Rasch Model(MFRM)을 LLM 채점자에 적용해 각 모델의 채점 편향을 통계적으로 측정합니다.
             </p>
 
             <div class="image-block">
@@ -223,10 +221,7 @@
             <h2>Experimental Results</h2>
 
             <h3>Dataset</h3>
-            <p>
-                ASAP (Automated Student Assessment Prize) 및 ASAP++ 데이터셋 사용.
-                12,978개 에세이, 8개 프롬프트, 7-10학년 대상.
-            </p>
+            <p>ASAP (Automated Student Assessment Prize) 및 ASAP++ 데이터셋을 사용했습니다. 12,978개 에세이, 8개 프롬프트, 7-10학년 대상.</p>
 
             <h3>Performance Comparison</h3>
             <div class="table-wrap">
@@ -259,6 +254,12 @@
                             <td>Moderate</td>
                         </tr>
                         <tr>
+                            <td>LLaMA 4 (Single)</td>
+                            <td>0.433</td>
+                            <td>0.0020</td>
+                            <td>Meta-LLM과 같은 모델</td>
+                        </tr>
+                        <tr>
                             <td>Majority Voting</td>
                             <td>0.430</td>
                             <td>-</td>
@@ -274,6 +275,11 @@
                 </table>
             </div>
 
+            <p>
+                Meta-LLM의 QWK는 GPT-4o, Gemini, LLaMA 단독과 다수결 앙상블보다 높았습니다. Claude 3.5 단독(0.471)만 조금 높았지만 차이는 0.011로 실질적인 차이가 아니라고 판단했고,
+                편향 분산은 Claude 단독(0.0017)의 절반 이하로 줄였습니다. 어느 모델이 가장 잘 채점할지 미리 알 수 없는 상황에서도 한 모델에 기대지 않고 안정적인 점수를 낸다는 점이 이 구조의 장점입니다.
+            </p>
+
             <h3>Trait-level Analysis</h3>
             <div class="table-wrap">
                 <table>
@@ -282,7 +288,7 @@
                             <th>Trait</th>
                             <th>β-Aware QWK</th>
                             <th>β-Blind QWK</th>
-                            <th>Improvement</th>
+                            <th>ΔQWK</th>
                             <th>β Variance Reduction</th>
                         </tr>
                     </thead>
@@ -291,29 +297,36 @@
                             <td>Content</td>
                             <td>0.516</td>
                             <td>0.448</td>
-                            <td>+6.8%</td>
+                            <td>+0.068</td>
                             <td>-40%</td>
                         </tr>
                         <tr>
                             <td>Organization</td>
                             <td>0.505</td>
                             <td>0.423</td>
-                            <td>+8.2%</td>
+                            <td>+0.082</td>
                             <td>-75%</td>
                         </tr>
                         <tr>
                             <td>Language</td>
                             <td>0.535</td>
                             <td>0.467</td>
-                            <td>+6.8%</td>
+                            <td>+0.068</td>
                             <td>-89%</td>
                         </tr>
                         <tr>
                             <td>Narrativity</td>
                             <td>0.592</td>
                             <td>0.523</td>
-                            <td>+6.9%</td>
+                            <td>+0.069</td>
                             <td>-78%</td>
+                        </tr>
+                        <tr>
+                            <td>Conventions</td>
+                            <td>0.272</td>
+                            <td>0.357</td>
+                            <td>-0.085</td>
+                            <td>-19%</td>
                         </tr>
                     </tbody>
                 </table>
