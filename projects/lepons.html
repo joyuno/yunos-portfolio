@@ -40,7 +40,7 @@
                 <span class="badge">2026.07 ~ 현재</span>
                 <span class="badge">1인 기획 · 개발 · 출시</span>
                 <span class="badge">Windows · macOS · iPhone · Android</span>
-                <span class="badge">데스크톱 1.14.1</span>
+                <span class="badge">데스크톱 1.14.4</span>
                 <span class="badge">MIT 오픈소스</span>
             </div>
             <p style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 22px;">
@@ -253,7 +253,7 @@
         <div class="container">
             <h2>개발 흐름과 출시</h2>
             <p>
-                7월 24일 설계 문서를 쓰면서 시작해 커밋 1,400여 개를 쌓았고 데스크톱 1.0(9월 1일)부터 1.14.1(12월 9일)까지 냈습니다. 기능마다 설계 문서에 근거와 기각한 대안을 먼저 적었습니다. 구현은 AI 코딩 에이전트에게 나눠 맡긴 뒤 직접 검증했습니다.
+                7월 24일 설계 문서를 쓰면서 시작해 커밋 1,500여 개를 쌓았고 데스크톱 1.0(9월 1일)부터 1.14.4(12월 14일)까지 냈습니다. 기능마다 설계 문서에 근거와 기각한 대안을 먼저 적었습니다. 구현은 AI 코딩 에이전트에게 나눠 맡긴 뒤 직접 검증했습니다.
                 제가 매일 쓰는 도구라 불편한 점이 보이면 그날 고쳐서 다음 버전에 넣었습니다.
             </p>
             <ol class="flow">
@@ -262,13 +262,14 @@
                 <li><b>10.31 1.8</b><span>폰 앱, 워크플로우 지도</span></li>
                 <li><b>11.25 ~ 12.01 1.11 ~ 1.13</b><span>봇, 채팅 화면, 계정 여러 개</span></li>
                 <li><b>12.08 1.14</b><span>Git 탭, 칸 안 브라우저, AI 화면 조작</span></li>
+                <li><b>12월 Google Play</b><span>Android 폰 앱 정식 출시</span></li>
             </ol>
 
-            <h3>출시 현황 (2026년 12월 9일 기준)</h3>
+            <h3>출시 현황 (2026년 12월 15일 기준)</h3>
             <ul class="feature-list">
-                <li><strong>Windows · macOS</strong>1.14.1까지 정식 배포했습니다. lepons.app과 GitHub 릴리스에서 받습니다. Windows 앱 안 업데이트는 보통 <code>app.asar</code>만 바꾸는 10MB 정도의 패치로 끝나고 Electron이나 네이티브 모듈이 바뀐 버전만 전체 설치 파일로 받습니다. macOS는 Apple 서명과 공증을 받은 설치 파일로 업데이트합니다.</li>
-                <li><strong>iPhone</strong>App Store에 출시했습니다(폰 앱 1.0.9).</li>
-                <li><strong>Android</strong>Google Play 비공개 테스트를 거쳐 정식 출시를 신청했고 지금 최종 심사 중입니다. 그동안은 GitHub 릴리스의 APK로 설치할 수 있습니다.</li>
+                <li><strong>Windows · macOS</strong>1.14.4까지 정식 배포했습니다. lepons.app과 GitHub 릴리스에서 받습니다. Windows 앱 안 업데이트는 보통 <code>app.asar</code>만 바꾸는 10MB 정도의 패치로 끝나고 Electron이나 네이티브 모듈이 바뀐 버전만 전체 설치 파일로 받습니다. macOS는 Apple 서명과 공증을 받은 설치 파일로 업데이트합니다.</li>
+                <li><strong>iPhone</strong>App Store에 출시했습니다.</li>
+                <li><strong>Android</strong>Google Play 비공개 테스트를 거쳐 정식 출시했습니다. GitHub 릴리스의 APK로도 설치할 수 있습니다.</li>
                 <li><strong>사이트와 운영</strong>lepons.app을 한국어·영어로 열고 설치 파일, 개인정보처리방침, 지원 페이지, 릴리스 RSS를 운영합니다. 가입 없이 무료로 쓰고 광고나 인앱 결제는 없으며 소스는 MIT 라이선스로 공개했습니다. 홍보 영상과 App Store 스크린샷, 3개 언어 스토어 소개문도 직접 만들었습니다.</li>
                 <li><strong>품질</strong>데스크톱 앱과 폰 앱 모두 <code>node --test</code>로 테스트 파일 200여 개를 돌리고 폰 앱은 Maestro로 데모 화면 흐름을 CI에서 확인합니다.</li>
             </ul>
