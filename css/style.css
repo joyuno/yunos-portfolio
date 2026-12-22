@@ -621,6 +621,7 @@ tr:last-child td { border-bottom: 0; }
 
 @media (max-width: 720px) {
     .flow { flex-direction: column; gap: 22px; }
+    .flow > li { flex: none; }
     .flow > li + li { margin-left: 0 !important; }
     .flow > li + li::before { left: 50%; top: -17px; transform: translateX(-50%) rotate(135deg); }
 }

@@ -40,11 +40,11 @@
                 </span>
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                    Full Stack AI
+                    3인 팀 · AI 에이전트와 RAG 담당
                 </span>
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                    10,000+ Problems
+                    5,000+ Problems
                 </span>
                 <span class="badge">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
@@ -128,7 +128,7 @@
             <p>
                 <strong>CodeFill</strong>은 12개의 전문화된 LLM Agent가 협업하여
                 사용자 맞춤형 코딩 학습을 돕는 AI 교육 플랫폼입니다.
-                Baekjoon(8,000+), TACO(1,500+), Programmers(459) 등 <strong>10,000개 이상의 문제</strong>와
+                Baekjoon, TACO, Programmers 등에서 모은 <strong>5,000개 이상의 문제</strong>와
                 4가지 문제 유형(빈칸/퍼즐/대화형/직접구현), RAG 문제 검색,
                 ELO + BKT 학습 분석, 농장 게이미피케이션을 통합했습니다.
             </p>
@@ -151,7 +151,7 @@
                     <div class="arch-number">2</div>
                     <div class="arch-content">
                         <h4>Multi-Agent Orchestration (12 Agents)</h4>
-                        <p>Intent 분류, 문제 생성(CodeGen), 유형별 변환(Blank/Puzzle/Guided), 사용자 풀이 기반 힌트, 코드 검증, 피드백 분석 등 전문화된 Agent들이 OpenRouter로 작업에 맞는 LLM(Gemini/GPT-4o-mini)을 선택해 협업합니다.</p>
+                        <p>Intent 분류, 문제 생성(CodeGen), 유형별 변환(Blank/Puzzle/Guided), 사용자 풀이 기반 힌트, 코드 검증, 피드백 분석 등 전문화된 Agent들이 협업합니다. 대부분은 Gemini 3 Flash로, 새 문제 생성은 Gemini 3 Pro로 돌립니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
@@ -247,10 +247,10 @@
                 <div class="layer"><div class="layer-name">AI · LLM</div>
                     <ul class="layer-nodes"><li class="mine">LangGraph 오케스트레이터<small>정보 수집 · 문제 탐색 · 풀이 지원 그래프</small></li><li class="mine">LLM 에이전트 12개<small>문제 생성 · 변환 · 힌트 · 피드백</small></li><li class="mine">의도 분류기<small>임베딩 + LLM 하이브리드</small></li></ul></div>
                 <div class="layer"><div class="layer-name">데이터</div>
-                    <ul class="layer-nodes"><li>Supabase PostgreSQL</li><li class="mine">pgvector<small>10,000+ 문제 임베딩 검색</small></li><li>PG 캐시<small>TTL 기반</small></li></ul></div>
+                    <ul class="layer-nodes"><li>Supabase PostgreSQL</li><li class="mine">pgvector<small>문제 임베딩 검색</small></li><li>PG 캐시<small>TTL 기반</small></li></ul></div>
                 <div class="layer"><div class="layer-name">외부 서비스</div>
-                    <ul class="layer-nodes"><li>OpenRouter<small>Claude · GPT-4o · Gemini</small></li><li>Judge0<small>코드 실행 샌드박스</small></li><li class="mine">LangSmith<small>LLM 호출 모니터링</small></li><li>Azure Translator</li></ul></div>
-                <p class="layers-note"><i></i>표시가 있는 칸이 직접 맡은 부분입니다. AWS 배포와 CI/CD는 팀원이 구성했습니다.</p>
+                    <ul class="layer-nodes"><li>LLM API<small>Gemini 3 Flash · Pro</small></li><li>Judge0<small>코드 실행 샌드박스</small></li><li class="mine">LangSmith<small>LLM 호출 모니터링</small></li><li>Azure Translator</li></ul></div>
+                <p class="layers-note"><i></i>표시가 있는 칸이 직접 맡은 부분입니다. 농장·뱃지·미션, AI Coach 분석 리포트, AWS 배포와 CI/CD는 팀원이 맡았고 화면은 함께 만들었습니다.</p>
             </div>
 
             <h3>에이전트 파이프라인</h3>
@@ -281,47 +281,47 @@
                         </tr>
                         <tr>
                             <td><strong>Blank Problem Agent</strong></td>
-                            <td>Gemini Flash</td>
-                            <td>원본 코드에서 핵심 부분만 빈칸으로 변환 (구조 100% 유지)</td>
+                            <td>Gemini 3 Flash</td>
+                            <td>원본 코드에서 핵심 부분만 빈칸으로 변환 (구조 유지)</td>
                         </tr>
                         <tr>
                             <td><strong>Puzzle Problem Agent</strong></td>
-                            <td>Gemini Flash</td>
+                            <td>Gemini 3 Flash</td>
                             <td>코드를 논리적 블록(5-12개)으로 분해, 들여쓰기 레벨 계산</td>
                         </tr>
                         <tr>
                             <td><strong>Guided Problem Agent</strong></td>
-                            <td>Gemini Flash</td>
+                            <td>Gemini 3 Flash</td>
                             <td>개념 설명 → 변수 가이드 → 스타터 코드 생성</td>
                         </tr>
                         <tr>
                             <td><strong>Guided Tutor Agent</strong></td>
-                            <td>GPT-4o-mini</td>
+                            <td>Gemini 3 Flash</td>
                             <td>1대1 대화형 튜터링, Checkpoint 기반 진행상황 추적</td>
                         </tr>
                         <tr>
                             <td><strong>Hint Agents (x3)</strong></td>
-                            <td>Gemini Flash</td>
+                            <td>Gemini 3 Flash</td>
                             <td>유형별(빈칸/퍼즐/대화형) 사용자 풀이 기반 맞춤 힌트 생성</td>
                         </tr>
                         <tr>
                             <td><strong>Chat Agent</strong></td>
-                            <td>GPT-4o-mini</td>
+                            <td>Gemini 3 Flash</td>
                             <td>문제 풀이 중 일반 채팅 및 질문 응답</td>
                         </tr>
                         <tr>
                             <td><strong>Free Chat Agent</strong></td>
-                            <td>GPT-4o-mini</td>
+                            <td>Gemini 3 Flash</td>
                             <td>자유로운 대화, 알고리즘 개념 질문 응답</td>
                         </tr>
                         <tr>
                             <td><strong>Feedback Agent</strong></td>
-                            <td>GPT-4o-mini</td>
+                            <td>Gemini 3 Flash</td>
                             <td>풀이 완료 후 5단계 등급 피드백: Perfect/Excellent/Good/Keep Going/Learning</td>
                         </tr>
                         <tr>
                             <td><strong>Analysis Agent</strong></td>
-                            <td>Gemini Flash</td>
+                            <td>Gemini 3 Flash</td>
                             <td>학습 데이터 분석, ELO/BKT 계산, 약점 분석 리포트</td>
                         </tr>
                     </tbody>
@@ -390,7 +390,7 @@
             <h3>2. 문제 유형 변환 시스템</h3>
             <p>
                 원본 문제(솔루션 포함)를 사용자가 선택한 유형으로 변환합니다.
-                각 Agent는 원본 코드의 구조를 100% 유지한 채 학습용 형태로 바꿉니다.
+                각 Agent는 원본 코드의 구조를 유지한 채 학습용 형태로 바꿉니다.
             </p>
 
             <h3>3. 유형별 사용자 풀이 기반 힌트 시스템</h3>
@@ -420,8 +420,7 @@
                     <div class="skill-list">
                         <span class="skill-tag">OpenRouter</span>
                         <span class="skill-tag">Gemini 3 Pro</span>
-                        <span class="skill-tag">Gemini Flash</span>
-                        <span class="skill-tag">GPT-4o-mini</span>
+                        <span class="skill-tag">Gemini 3 Flash</span>
                         <span class="skill-tag">text-embedding-3-small</span>
                         <span class="skill-tag">LangSmith</span>
                     </div>
@@ -482,7 +481,7 @@
                     <tbody>
                         <tr>
                             <td>Total Problems</td>
-                            <td><strong>10,000+</strong> (Baekjoon 8K + TACO 1.5K + Programmers 459)</td>
+                            <td><strong>5,000+</strong> (Baekjoon, TACO, Programmers)</td>
                         </tr>
                         <tr>
                             <td>LLM Agents</td>
@@ -530,9 +529,9 @@
             <h3>Technical Achievements</h3>
             <ul>
                 <li><strong>LangGraph Multi-Agent Orchestration</strong>: Intent Tool 기반으로 category/action을 분류한 뒤 InfoCollection/Discovery/Solving 파이프라인으로 라우팅합니다. 12개 전문 Agent가 협업해 문제 탐색부터 풀이 지원까지 처리합니다.</li>
-                <li><strong>RAG + CodeGen Hybrid</strong>: pgvector 기반 Hybrid Search(Vector + Metadata) + CodeGen Fallback으로 관련 문제를 제공합니다. 10,000+ 문제 DB에서 유사도가 0.30 미만이면 새 문제를 자동 생성합니다.</li>
-                <li><strong>유형별 코드 변환</strong>: 원본 코드 구조를 100% 유지하며 빈칸/퍼즐/대화형으로 자동 변환합니다. 사용자 풀이에 맞춘 힌트 시스템으로 소크라테스식 학습을 유도합니다.</li>
-                <li><strong>게이미피케이션 통합</strong>: Phaser.js 기반 농장 시스템, 30+ 뱃지, 일일/주간 미션, 친구 랭킹. 씨앗 드롭률(Common 70%, Rare 25%, Epic 5%)로 보상을 기대하게 합니다.</li>
+                <li><strong>RAG + CodeGen Hybrid</strong>: pgvector 기반 Hybrid Search(Vector + Metadata) + CodeGen Fallback으로 관련 문제를 제공합니다. 5,000+ 문제 DB에서 유사도가 0.30 미만이면 새 문제를 자동 생성합니다.</li>
+                <li><strong>유형별 코드 변환</strong>: 원본 코드 구조를 유지하며 빈칸/퍼즐/대화형으로 자동 변환합니다. 사용자 풀이에 맞춘 힌트 시스템으로 소크라테스식 학습을 유도합니다.</li>
+                <li><strong>게이미피케이션 통합</strong>: Phaser.js 기반 농장 시스템, 30+ 뱃지, 일일/주간 미션, 친구 랭킹. 어려운 문제를 풀수록 희귀한 씨앗이 나올 확률이 높아집니다.</li>
                 <li><strong>ELO + BKT 분석</strong>: ELO 레이팅(600~1600, K-Factor 동적 조정) + Bayesian Knowledge Tracing(P_T=0.1, P_G=0.2, P_S=0.1)으로 스킬별 숙달도를 추적하고 개인화 추천을 제공합니다.</li>
             </ul>
 
@@ -542,7 +541,7 @@
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 코드 구조 유지하며 빈칸 변환</h4>
-                        <p><strong>Solution:</strong> 엄격한 프롬프트 규칙(변수명/매직넘버 빈칸 금지)에 AST 기반 후처리 검증을 더합니다. 원본 코드와 diff를 비교해 구조가 바뀌면 재생성합니다.</p>
+                        <p><strong>Solution:</strong> 프롬프트에서 변수명과 매직 넘버는 빈칸으로 만들지 못하게 했습니다. 정답은 있는데 코드에 빈칸 표시가 없으면 무엇이 빠졌는지 알려 주고 최대 세 번까지 다시 만듭니다. 저장된 문제를 꺼낼 때도 빈칸이 없으면 쓰지 않습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
@@ -556,21 +555,21 @@
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: LLM 응답 일관성</h4>
-                        <p><strong>Solution:</strong> Pydantic Structured Output으로 JSON 스키마를 강제합니다. 실패하면 재시도하고 후처리 Validation도 거칩니다. 품질은 LangSmith로 모니터링합니다.</p>
+                        <p><strong>Solution:</strong> 응답을 JSON 형식으로 받고 Pydantic 모델로 형식을 검사합니다. 문제 변환은 형식이 틀리면 다시 요청합니다. 품질은 LangSmith로 모니터링합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
-                        <h4>Challenge: 10,000+ 문제 검색 성능</h4>
-                        <p><strong>Solution:</strong> pgvector IVFFlat 인덱스(lists=100) + 메타데이터 사전 필터링. Programmers 문제는 별도 임베딩 테이블로 분리해 용도별로 최적화합니다.</p>
+                        <h4>Challenge: "쉬운 DP 문제"에 중간 난이도가 섞이던 검색</h4>
+                        <p><strong>Solution:</strong> 비슷한 문제를 먼저 뽑고 조건으로 거르니 조건에 맞는 문제가 이미 빠져 있었습니다. 순서를 뒤집어 난이도와 주제로 먼저 거르고 그 안에서 유사도로 순위를 매겼습니다. 한국어 주제명은 영어 태그와 이어지지 않아 매핑 표를 만들었습니다. Programmers 문제는 별도 임베딩 테이블로 나눴습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">!</div>
                     <div class="arch-content">
                         <h4>Challenge: 실시간 코드 실행 보안</h4>
-                        <p><strong>Solution:</strong> Judge0 Sandbox 격리 환경. 시간(5초)/메모리(256MB) 제한. 네트워크 접근을 차단해 악의적 코드를 막습니다.</p>
+                        <p><strong>Solution:</strong> Judge0 Sandbox 격리 환경. CPU 시간(5초)과 메모리(128MB)를 제한해 무한 루프나 과도한 메모리 사용이 서비스로 번지지 않게 합니다.</p>
                     </div>
                 </div>
             </div>
