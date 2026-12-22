@@ -142,8 +142,8 @@
                 <div class="arch-item">
                     <div class="arch-number">2</div>
                     <div class="arch-content">
-                        <h4>채팅 화면</h4>
-                        <p>Claude Code·Codex 세션을 터미널 대신 말풍선으로 봅니다. 터미널 화면을 긁어 오지 않고 AI가 직접 남기는 대화 기록(JSONL)을 읽어서 그립니다. 기록 폴더를 지켜보다가 바뀌면 다시 읽습니다. 도구 호출은 "N초 작업 완료" 한 줄로 접고 하위 에이전트는 따로 한 줄씩 보여 줍니다. AI가 묻는 선택지는 카드로 떠서 눌러서 답합니다. 밑에서는 원래 터미널이 칸 크기 그대로 돌고 있어서 언제든 터미널로 돌아갈 수 있습니다. Claude Code의 권한 요청과 질문은 화면 글자를 읽어 추측하지 않고 Claude Code의 훅으로 받아 카드로 띄웁니다.</p>
+                        <h4>Chat UI</h4>
+                        <p>Claude Code·Codex 세션에 TUI 대신 CHAT UI를 제공합니다. 터미널 화면을 긁어 오지 않고 AI가 직접 남기는 대화 기록(JSONL)을 읽어서 그립니다. 기록 폴더를 지켜보다가 바뀌면 다시 읽습니다. 도구 호출은 "N초 작업 완료" 한 줄로 접고 하위 에이전트는 따로 한 줄씩 보여 줍니다. AI가 묻는 선택지는 카드로 떠서 눌러서 답합니다. 밑에서는 원래 터미널이 칸 크기 그대로 돌고 있어서 언제든 터미널로 돌아갈 수 있습니다. Claude Code의 권한 요청과 질문은 화면 글자를 읽어 추측하지 않고 Claude Code의 훅으로 받아 카드로 띄웁니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
@@ -177,21 +177,21 @@
                 <div class="arch-item">
                     <div class="arch-number">7</div>
                     <div class="arch-content">
-                        <h4>AI가 브라우저와 화면을 다루기 (1.14)</h4>
+                        <h4>브라우저 에이전트 기능 (1.14)</h4>
                         <p>Lepons에 연결된 AI는 MCP 도구로 칸 안 브라우저를 열고, 읽고, 누르고, 입력합니다. 세션마다 처음 쓸 때 승인을 묻고 AI가 다루는 동안에는 'AI 조작 중' 띠와 멈추기 버튼을 띄웁니다. 사람이 탭을 직접 누르면 AI는 멈춥니다. Windows에서는 Cua Driver(MIT)로 AI가 고른 앱 창 하나를 다루게 했습니다. 한 번에 한 세션만 쓸 수 있고 앱은 설치된 목록에 있는 것만 실행합니다. AI가 입력한 글자는 저장하지 않고 길이만 남깁니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">8</div>
                     <div class="arch-content">
-                        <h4>화면 전반</h4>
+                        <h4>서비스 가이드라인</h4>
                         <p>Claude Code, Codex, Grok, Antigravity, Cursor, OpenCode 여섯 가지 AI를 같은 창에서 고르고 시작합니다. 메뉴와 안내는 처음부터 한국어로 썼고 영어·중국어까지 3개 언어를 지원합니다. AI 설치와 로그인, 원격 PC 연결, 폰 연결은 버튼과 안내만 따라가면 끝나서 터미널을 거의 열지 않아도 됩니다. 설정 화면은 데이터를 불러오는 동안 실제 모양을 닮은 회색 자리를 먼저 그려서 다 불러온 뒤에도 화면이 덜컹거리지 않습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">9</div>
                     <div class="arch-content">
-                        <h4>터미널에서 연 Claude 옮겨 오기</h4>
+                        <h4>Claude Code를 모바일에서 개발하기</h4>
                         <p>터미널에서 <code>claude</code>를 직접 실행해도 같은 대화를 Lepons 탭으로 옮겨 폰에서도 이어 갑니다. 한 대화에 두 프로그램이 붙지 않게 원래 프로세스를 끝낸 뒤 이어 엽니다. 입력 중이거나 답하는 중이면 기다리고, 같은 폴더에 여러 개가 떠 있으면 건드리지 않습니다. 주기적으로 감시하지 않고 앱을 켤 때, 폰을 열 때, 명령을 입력할 때만 확인합니다.</p>
                     </div>
                 </div>
@@ -275,7 +275,7 @@
                 <li><b>07.24 설계 시작</b><span>문제 정의, 결정 기록</span></li>
                 <li><b>09.01 데스크톱 1.0</b><span>Windows · macOS 앱</span></li>
                 <li><b>10.31 1.8</b><span>폰 앱, 워크플로우 지도</span></li>
-                <li><b>11.25 ~ 12.01 1.11 ~ 1.13</b><span>봇, 채팅 화면, 계정 여러 개</span></li>
+                <li><b>11.25 ~ 12.01 1.11 ~ 1.13</b><span>봇, Chat UI, 계정 여러 개</span></li>
                 <li><b>12.08 1.14</b><span>Git 탭, 칸 안 브라우저, AI 화면 조작</span></li>
                 <li><b>12월 Google Play</b><span>Android 폰 앱 정식 출시</span></li>
                 <li><b>12.19 2.0</b><span>봇 지휘실, 예약 작업, 칸 배치</span></li>
