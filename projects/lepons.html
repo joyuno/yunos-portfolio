@@ -200,7 +200,7 @@
                     <div class="arch-number">3</div>
                     <div class="arch-content">
                         <h4>계정 전환</h4>
-                        <p>AI마다 계정을 여러 개 등록하고 순서를 정해 두면 사용 한도에 걸렸을 때 다음 계정으로 같은 대화를 이어 갑니다. 계정마다 설정 폴더는 따로 두되(Claude는 <code>CLAUDE_CONFIG_DIR</code>, Codex는 <code>CODEX_HOME</code>) 대화 기록 폴더는 같이 쓰게 했습니다. 계정을 바꿔도 인수인계 없이 같은 대화를 다시 열면 됩니다. Claude는 장기 로그인 토큰(<code>claude setup-token</code>)으로도 등록할 수 있고 세션 안에서 직접 <code>/login</code>으로 바꾸면 탭 이름과 사용량이 그 계정으로 바뀝니다. 등록한 계정이 모두 한도에 걸리면 지금까지의 요청과 고친 파일을 파일 하나에 정리해 다른 AI에게 넘깁니다.</p>
+                        <p>AI마다 계정을 여러 개 등록하고 순서를 정해 두면 사용 한도에 걸렸을 때 다음 계정으로 같은 대화를 이어 갑니다. 계정마다 설정 폴더는 따로 두되(Claude는 <code>CLAUDE_CONFIG_DIR</code>, Codex는 <code>CODEX_HOME</code>) 대화 기록 폴더는 같이 쓰게 했습니다. 계정을 바꿔도 인수인계 없이 같은 대화를 다시 열면 됩니다. Claude는 장기 로그인 토큰(<code>claude setup-token</code>)으로도 등록할 수 있고 세션 안에서 직접 <code>/login</code>으로 바꾸면 탭 이름과 사용량이 그 계정으로 바뀝니다. 등록한 계정이 모두 한도에 걸리면 지금까지의 요청과 고친 파일을 파일 하나에 정리해 다른 AI에게 전달합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
@@ -214,14 +214,14 @@
                     <div class="arch-number">5</div>
                     <div class="arch-content">
                         <h4>내 LLM 연결 (OpenCode)</h4>
-                        <p>구독형 AI만 쓰지 않아도 되게 Ollama·LM Studio·vLLM으로 띄운 내 서버 모델이나 OpenRouter·OpenAI·Gemini·DeepSeek·Groq의 API 키 모델을 OpenCode로 연결했습니다. 파일 수정과 명령 실행은 OpenCode가 맡고, 연결한 모델은 무엇을 할지 판단합니다. 한 번 등록하면 어느 PC의 폴더에서든 AI 선택 목록에 나옵니다. 서버는 기본 포트(11434·1234·8000)에서 <code>/v1/models</code>를 조회해 자동으로 찾고, GPU가 있는 PC의 서버는 SSH 터널로 연결해 노트북이나 원격 서버의 세션에서도 씁니다. Lepons 전용 설정 파일(<code>OPENCODE_CONFIG</code>)과 <code>-m</code>으로 모델을 지정해서 사용자가 쓰던 OpenCode 설정은 건드리지 않습니다. API 키는 이 PC에 암호화해 두고 실행 명령이나 설정 파일에는 쓰지 않고 환경 변수로만 넘깁니다. 도구를 못 쓰는 모델은 고를 때 미리 알려 주고, 작은 모델은 내 CLAUDE.md와 스킬을 읽지 않는 가벼운 모드로 실행합니다.</p>
+                        <p>구독형 AI만 쓰지 않아도 되게 Ollama·LM Studio·vLLM으로 실행한 내 서버 모델이나 OpenRouter·OpenAI·Gemini·DeepSeek·Groq의 API 키 모델을 OpenCode로 연결했습니다. 파일 수정과 명령 실행은 OpenCode가 맡고, 연결한 모델은 무엇을 할지 판단합니다. 한 번 등록하면 어느 PC의 폴더에서든 AI 선택 목록에 나옵니다. 서버는 기본 포트(11434·1234·8000)에서 <code>/v1/models</code>를 조회해 자동으로 찾고, GPU가 있는 PC의 서버는 SSH 터널로 연결해 노트북이나 원격 서버의 세션에서도 씁니다. Lepons 전용 설정 파일(<code>OPENCODE_CONFIG</code>)과 <code>-m</code>으로 모델을 지정해서 사용자가 쓰던 OpenCode 설정은 건드리지 않습니다. API 키는 이 PC에 암호화해 두고 실행 명령이나 설정 파일에는 쓰지 않고 환경 변수로만 전달합니다. 도구를 못 쓰는 모델은 고를 때 미리 알려 주고, 작은 모델은 내 CLAUDE.md와 스킬을 읽지 않는 가벼운 모드로 실행합니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
                     <div class="arch-number">6</div>
                     <div class="arch-content">
                         <h4>분할 화면 안의 Git 탭과 브라우저 (1.14)</h4>
-                        <p>칸에서 바로 그 폴더의 Git 탭을 열어 브랜치, worktree, 바뀐 파일, 줄 단위 변경을 보고 커밋·push·pull까지 합니다. <code>git status --porcelain=v2</code> 출력을 읽어 그리고, <code>.env</code>나 키 파일은 경고 표시를 달아 처음부터 커밋에서 빼 둡니다. 커밋 메시지는 그 PC의 AI에게 초안을 받아 채울 수 있습니다. 웹 탭도 칸 안에서 엽니다. PC마다 브라우저 저장소를 따로 두어 로그인이 섞이지 않습니다. 원격 PC의 탭은 그 PC로 가는 SSH 연결 위의 SOCKS 프록시를 거칩니다. 원격에서 띄운 <code>localhost:3000</code>도 주소 그대로 열립니다. 지금 화면을 찍거나 요소를 골라서 같은 폴더의 AI에게 바로 넘길 수도 있습니다.</p>
+                        <p>칸에서 바로 그 폴더의 Git 탭을 열어 브랜치, worktree, 바뀐 파일, 줄 단위 변경을 보고 커밋·push·pull까지 합니다. <code>git status --porcelain=v2</code> 출력을 읽어 그리고, <code>.env</code>나 키 파일은 경고 표시를 달아 처음부터 커밋에서 빼 둡니다. 커밋 메시지는 그 PC의 AI에게 초안을 받아 채울 수 있습니다. 웹 탭도 칸 안에서 엽니다. PC마다 브라우저 저장소를 따로 두어 로그인이 섞이지 않습니다. 원격 PC의 탭은 그 PC로 가는 SSH 연결 위의 SOCKS 프록시를 거칩니다. 원격에서 실행한 <code>localhost:3000</code>도 주소 그대로 열립니다. 지금 화면을 찍거나 요소를 골라서 같은 폴더의 AI에게 바로 넘길 수도 있습니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
@@ -254,7 +254,7 @@
                     <div class="arch-number">10</div>
                     <div class="arch-content">
                         <h4>SSH 자동 설정</h4>
-                        <p>PC를 추가할 때 비밀번호를 한 번 넣으면 Lepons가 자기 공개키를 그 PC에 등록하고 그다음부터는 키로 접속합니다. 키를 넣었는데도 서버가 거부하면 같은 접속에서 읽기 전용 진단 스크립트를 돌립니다. 키 줄이 깨졌는지, <code>~/.ssh</code>의 권한과 소유자, SELinux 라벨, sshd 설정까지 확인합니다. 내 계정 파일은 바로 고치고 관리자 권한이 필요한 수정은 실행할 명령을 먼저 보여 준 뒤 사용자가 [고치기]를 눌러야 진행합니다. 원격에 tmux가 없으면 버튼 한 번으로 설치합니다. SSH는 Node의 ssh2 라이브러리로 직접 다룹니다.</p>
+                        <p>PC를 추가할 때 비밀번호를 한 번 넣으면 Lepons가 자기 공개키를 그 PC에 등록하고 그다음부터는 키로 접속합니다. 키를 넣었는데도 서버가 거부하면 같은 접속에서 읽기 전용 진단 스크립트를 실행합니다. 키 줄이 깨졌는지, <code>~/.ssh</code>의 권한과 소유자, SELinux 라벨, sshd 설정까지 확인합니다. 내 계정 파일은 바로 고치고 관리자 권한이 필요한 수정은 실행할 명령을 먼저 보여 준 뒤 사용자가 [고치기]를 눌러야 진행합니다. 원격에 tmux가 없으면 버튼 한 번으로 설치합니다. SSH는 Node의 ssh2 라이브러리로 직접 다룹니다.</p>
                     </div>
                 </div>
                 <div class="arch-item">
