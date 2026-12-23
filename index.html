@@ -33,7 +33,7 @@
                 <p class="role">기업 환경에 맞는 AI 서비스를 개발하고 모델이 제대로 작동하는지 검증하는 AI 엔지니어입니다.</p>
                 <div class="intro-body">
                     <p>테라시스에서 APM 제품의 AI 어시스턴트를 만들고 있습니다. 외부 API를 쓸 수 없는 고객 환경에 설치하는 제품입니다. 자연어 데이터 조회와 검색, 답변 평가까지 맡았습니다.</p>
-                    <p>복단대학교에서 통계학을 전공했고 LLM 채점 편향을 줄이는 연구에 참여했습니다. 개인 제품으로는 여러 PC의 AI 코딩 에이전트를 한 화면과 폰에서 관리하는 Lepons를 혼자 만들어 데스크톱과 모바일에 출시했습니다.</p>
+                    <p>복단대학교에서 통계학을 전공했고 LLM 채점 편향을 줄이는 연구에 참여했습니다. 개인 제품으로는 여러 PC의 AI 코딩 에이전트를 한 화면에서 관리하는 앱 Lepons를 혼자 만들어 데스크톱과 모바일에 출시했습니다.</p>
                 </div>
                 <div class="intro-links">
                     <a href="https://github.com/joyuno" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -50,8 +50,8 @@
                     <ul>
                         <li><a href="projects/omnitrace.html#case-rca">
                             <strong>4건 → 13건</strong>
-                            <span>처음 보는 시스템의 장애 18건에서 원인 서비스를 1순위로 맞힌 수</span>
-                            <small>OmniTrace. 공개 장애 데이터를 재생하고 규칙으로 채점. 13건은 틀린 사례를 고친 뒤 같은 데이터로 다시 잰 값</small>
+                            <span>개발에 쓰지 않은 시스템의 장애 18건 중 원인 서비스를 1순위로 맞힌 건수</span>
+                            <small>OmniTrace. 공개 장애 데이터로 시험하고 규칙으로 채점. 13건은 틀린 사례를 보고 개선한 뒤 같은 데이터로 다시 측정한 값</small>
                         </a></li>
                         <li><a href="projects/adbias.html#evaluation">
                             <strong>57.9% 감소</strong>
@@ -60,8 +60,8 @@
                         </a></li>
                         <li><a href="projects/lguplus.html#impact">
                             <strong>약 2시간 → 15분</strong>
-                            <span>매일 손으로 하던 경쟁사 요금제 조사 시간</span>
-                            <small>LG U+ 사무보조. 수집, 비교표, 메일 발송을 자동화하고 비개발 직무 담당자 1명에게 인계</small>
+                            <span>매일 수작업으로 하던 경쟁사 요금제 조사 시간</span>
+                            <small>LG U+ 사무보조. 수집, 비교표, 메일 발송을 자동화하고 비개발 직무 담당자 1명에게 인수인계</small>
                         </a></li>
                     </ul>
                 </section>
@@ -76,12 +76,12 @@
                         <div class="work-when"><strong>2026.02 ~ 현재</strong>테라시스 · 팀 제품</div>
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--work)"></span><a href="projects/omnitrace.html">OmniTrace: 폐쇄망 APM을 위한 LLM 어시스턴트와 평가 시스템</a></h3>
-                            <p class="what">서버 운영자가 말로 물으면 모니터링 데이터를 조회해 답하는 온프레미스 제품 · 고객사 POC 진행</p>
+                            <p class="what">서버 운영자가 자연어로 질문하면 모니터링 데이터를 조회해 답하는 온프레미스 제품 · 고객사 POC 진행</p>
                             <dl class="brief">
                             <div><dt>맡은 일</dt><dd>AI 어시스턴트, 답변 평가, 알림 시나리오 엔진. 수집 인프라는 팀이 만들었습니다.</dd></div>
-                            <div><dt>문제</dt><dd>고객 환경이 폐쇄망이라 GPU 한 장에서 도는 모델로 답해야 했고 프롬프트를 고쳐도 좋아졌는지 우연인지 구분되지 않았습니다.</dd></div>
-                            <div><dt>해결</dt><dd>모델을 여러 번 부르는 ReAct 대신 조회 순서를 코드로 고정했습니다. 채점기가 맞은 답을 틀렸다고 매기던 문제를 먼저 고쳐, 그 뒤의 수정이 효과가 있었는지 구분할 수 있게 했습니다.</dd></div>
-                            <div><dt>결과</dt><dd>처음 보는 시스템의 원인 적중을 18건 중 4건에서 13건으로 올렸습니다. 없는 서비스 이름을 지어낸 답은 0건입니다.</dd></div>
+                            <div><dt>문제</dt><dd>고객 환경이 폐쇄망이라 GPU 한 장으로 실행할 수 있는 모델을 써야 했습니다. 프롬프트를 고쳐 점수가 올라도 실제로 나아진 것인지 우연인지 구분하기 어려웠습니다.</dd></div>
+                            <div><dt>해결</dt><dd>모델을 여러 번 부르는 ReAct 대신 조회 순서를 코드로 고정했습니다. 정답을 오답으로 판정하던 채점기를 먼저 고쳐, 이후 수정이 실제로 효과가 있었는지 확인할 수 있게 했습니다.</dd></div>
+                            <div><dt>결과</dt><dd>개발에 쓰지 않은 시스템에서 장애 원인을 1순위로 맞힌 건수가 18건 중 4건에서 13건으로 늘었습니다. 존재하지 않는 서비스를 원인으로 답한 경우는 없었습니다.</dd></div>
                             </dl>
                             <ul class="stack"><li>Gemma 4</li><li>FastAPI</li><li>Go</li><li>ClickHouse</li><li>Qdrant</li><li>React</li></ul>
                         </div>
@@ -89,13 +89,13 @@
                     <li class="work-item featured" id="lepons">
                         <div class="work-when"><strong>2026.07 ~ 현재</strong>1인 개발 · 출시</div>
                         <div class="work-body">
-                            <h3><span class="kind" style="--c: var(--product)"></span><a href="projects/lepons.html">Lepons: 여러 PC에 흩어진 AI 코딩 에이전트를 한 화면과 폰으로</a></h3>
+                            <h3><span class="kind" style="--c: var(--product)"></span><a href="projects/lepons.html">Lepons: 여러 PC의 AI 코딩 에이전트를 한 화면에서 관리하는 앱</a></h3>
                             <p class="what">Windows · macOS · App Store · Google Play 출시, MIT 오픈소스</p>
                             <dl class="brief">
                             <div><dt>맡은 일</dt><dd>기획, 설계, 데스크톱·모바일 앱과 중계 서버 개발, 스토어 출시와 운영까지 혼자 했습니다.</dd></div>
-                            <div><dt>문제</dt><dd>PC마다 도는 Claude Code와 Codex에게 다른 PC의 작업을 매번 설명해야 했고 자리를 비우면 에이전트가 승인을 기다리며 멈췄습니다.</dd></div>
-                            <div><dt>해결</dt><dd>이미 열린 SSH 연결에 역방향 터널을 걸어 원격 PC에 서버를 설치하지 않고도 다른 PC의 코드를 MCP로 읽게 했습니다. 비밀값은 가리고 보냅니다.</dd></div>
-                            <div><dt>결과</dt><dd>PC를 떠나 있어도 폰에서 승인하고 답할 수 있습니다. 공개한 릴리스는 67개입니다.</dd></div>
+                            <div><dt>문제</dt><dd>PC마다 Claude Code와 Codex를 따로 쓰다 보니 다른 PC에서 한 작업을 매번 다시 설명해야 했습니다. 자리를 비우면 에이전트는 승인을 기다리며 멈춰 있었습니다.</dd></div>
+                            <div><dt>해결</dt><dd>SSH 역방향 터널을 이용해 원격 PC에 별도 서버를 설치하지 않고도 다른 PC의 코드를 MCP로 읽을 수 있게 했습니다. API 키 같은 비밀값은 가린 뒤 전송합니다.</dd></div>
+                            <div><dt>결과</dt><dd>자리를 비워도 폰에서 승인하고 답할 수 있습니다. 지금까지 릴리스 67개를 공개했습니다.</dd></div>
                             </dl>
                             <ul class="stack"><li>TypeScript</li><li>Electron</li><li>Expo</li><li>Go</li><li>MCP</li><li>SSH</li></ul>
                         </div>
@@ -103,11 +103,11 @@
                     <li class="work-item featured" id="adbias">
                         <div class="work-when"><strong>2025</strong>5인 연구팀</div>
                         <div class="work-body">
-                            <h3><span class="kind" style="--c: var(--research)"></span><a href="projects/adbias.html">ADBIAS: 여러 LLM의 채점 편향을 재고 줄이는 연구</a></h3>
+                            <h3><span class="kind" style="--c: var(--research)"></span><a href="projects/adbias.html">ADBIAS: 여러 LLM의 채점 편향을 측정하고 줄이는 연구</a></h3>
                             <p class="what">자동 에세이 채점 논문 · 2025년 국제 학회 제출</p>
                             <dl class="brief">
                             <div><dt>맡은 일</dt><dd>채점 결과를 종합하는 Meta-LLM 설계와 성능 검증.</dd></div>
-                            <div><dt>문제</dt><dd>같은 에세이도 모델에 따라 채점이 후하거나 박합니다.</dd></div>
+                            <div><dt>문제</dt><dd>같은 에세이라도 모델에 따라 점수를 후하게 주거나 박하게 줍니다.</dd></div>
                             <div><dt>해결</dt><dd>교육 측정학의 MFRM으로 모델별 엄격도를 추정했습니다. 점수와 근거, 편향 정보를 함께 보는 Meta-LLM이 최종 점수를 내게 했습니다.</dd></div>
                             <div><dt>결과</dt><dd>LLaMA 4가 혼자 채점할 때보다 편향 분산이 57.9% 줄고 평균 QWK는 0.4326에서 0.4600으로 올랐습니다. 점수가 떨어진 항목과 한계도 상세 페이지에 적었습니다.</dd></div>
                             </dl>
@@ -127,7 +127,7 @@
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--work)"></span><a href="projects/sohmyeong.html">소명 처리 시스템</a></h3>
                             <p class="what">여러 기관이 함께 쓰는 보안 소명·결재 플랫폼</p>
-                            <p>팀이 설계한 기관별 데이터 분리를 여러 그룹까지 넓히고 LLM 보고서와 번역, 비동기 작업의 안정성을 맡았습니다. 숫자는 코드가 집계하고 모델은 문장만 씁니다. 다 쓴 문장은 코드가 근거와 다시 대조하고 고쳐도 틀린 숫자가 남으면 발행을 멈춥니다.</p>
+                            <p>팀이 설계한 기관별 데이터 분리를 여러 그룹에서도 쓸 수 있게 확장하고 LLM 보고서와 번역, 비동기 작업의 안정성을 맡았습니다. 숫자는 코드가 집계하고 모델은 문장만 씁니다. 완성된 문장의 숫자는 코드가 근거와 다시 대조하고, 수정한 뒤에도 틀린 숫자가 남으면 보고서를 발행하지 않습니다.</p>
                             <ul class="stack">
                                 <li>Python · FastAPI</li><li>Celery · Redis</li><li>PostgreSQL</li><li>React · TypeScript</li>
                             </ul>
@@ -138,7 +138,7 @@
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--work)"></span><a href="projects/lguplus.html">MVNO 요금제 조사 자동화</a></h3>
                             <p class="what">MVNO 영업팀 반복 업무 자동화</p>
-                            <p>매일 손으로 하던 경쟁사 요금제 조사를 수집, 엑셀 리포트, 메일 발송까지 자동화해 하루 2시간쯤 걸리던 일을 15분으로 줄였습니다. 처음 맡을 때부터 자동화할 수 있다고 보고 남는 시간에 만들었습니다. 3명이 하던 일을 1명이 관리할 수 있게 되어 비개발 직무 담당자 한 분에게 사용 가이드와 함께 넘겼고, 조직의 AX 과제로 채택됐습니다.</p>
+                            <p>매일 수작업으로 하던 경쟁사 요금제 조사를 데이터 수집부터 엑셀 리포트 작성, 메일 발송까지 자동화해 하루 2시간쯤 걸리던 일을 15분으로 줄였습니다. 처음 맡을 때부터 자동화할 수 있다고 보고 남는 시간에 만들었습니다. 3명이 하던 일을 1명이 관리할 수 있게 되어 비개발 직무 담당자 한 분에게 사용 가이드와 함께 인수인계했고, 조직의 AX 과제로 채택됐습니다.</p>
                             <ul class="stack">
                                 <li>Python</li><li>Selenium</li><li>Pandas</li>
                             </ul>
@@ -149,7 +149,7 @@
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--product)"></span><a href="projects/codefill.html">CodeFill</a></h3>
                             <p class="what">LangGraph 기반 코딩 학습 플랫폼</p>
-                            <p>에이전트 오케스트레이션, RAG 검색, FastAPI 백엔드를 맡았습니다. 문제 검색 결과가 없으면 난이도, 언어, 주제 순으로 조건을 풀어 다시 찾고 그래도 없으면 새 문제를 만들어 코드를 실제로 돌려 본 뒤 저장합니다. 풀이 중에 한 말을 문제 선택으로 잘못 알아듣던 오류는 분류기에 풀이 상태를 넘겨 고쳤습니다.</p>
+                            <p>에이전트 오케스트레이션, RAG 검색, FastAPI 백엔드를 맡았습니다. 문제 검색 결과가 없으면 난이도, 언어, 주제 순으로 조건을 넓혀 다시 찾습니다. 그래도 없으면 새 문제를 만들고, 코드를 실제로 실행해 확인한 뒤 저장합니다. 풀이 중에 입력한 말을 문제 선택으로 잘못 분류하던 오류는 분류기에 풀이 상태를 함께 전달해 해결했습니다.</p>
                             <ul class="stack">
                                 <li>LangGraph</li><li>FastAPI</li><li>pgvector</li><li>Judge0</li><li>Next.js</li>
                             </ul>
@@ -160,7 +160,7 @@
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--product)"></span><a href="projects/oyeon.html">오연(五緣)</a></h3>
                             <p class="what">사주 궁합 매칭 앱과 웹 궁합 서비스 oyeon.app</p>
-                            <p>웹 서비스는 990원 단건 결제로 운영하고 앱은 스토어 출시를 준비하고 있습니다. 사주와 점수는 규칙 엔진이 계산하고 LLM은 문장만 써서 호출 비용을 줄였습니다. Claude API가 실패하거나 하루 상한을 넘으면 오픈소스 모델로, 그마저 실패하면 규칙 문장으로 바꿔 결과를 끝까지 보여 줍니다.</p>
+                            <p>웹 서비스는 990원 단건 결제로 운영하고 앱은 스토어 출시를 준비하고 있습니다. 사주와 점수는 규칙 엔진이 계산하고 LLM은 문장만 써서 호출 비용을 줄였습니다. Claude API가 실패하거나 하루 상한을 넘으면 오픈소스 모델을 쓰고, 그것도 실패하면 규칙 엔진이 만든 문장을 대신 보여 줍니다.</p>
                             <ul class="stack">
                                 <li>Flutter</li><li>FastAPI</li><li>PostgreSQL</li><li>오픈소스 LLM</li><li>Claude API</li>
                             </ul>
@@ -171,7 +171,7 @@
                         <div class="work-body">
                             <h3><span class="kind" style="--c: var(--research)"></span><a href="projects/thesis.html">LSTM 예측 + MVO 포트폴리오 최적화</a></h3>
                             <p class="what">통계학과 졸업논문</p>
-                            <p>두 LSTM으로 수익률과 변동성을 예측해 평균-분산 최적화에 넣고 목표 변동성에 맞춰 CSI 300 종목 비중을 정하는 모델입니다. 여섯 설정 중 두 설정은 지수가 오른 기간과 내린 기간 모두 지수보다 Sharpe Ratio가 높았고, 나머지는 기간에 따라 달랐습니다. 결과를 읽을 때 조심할 점도 함께 적었습니다.</p>
+                            <p>두 LSTM으로 수익률과 변동성을 예측해 평균-분산 최적화에 넣고 목표 변동성에 맞춰 CSI 300 종목 비중을 정하는 모델입니다. 여섯 설정 중 두 설정은 지수가 오른 기간과 내린 기간 모두 지수보다 Sharpe Ratio가 높았고, 나머지는 기간에 따라 달랐습니다. 결과를 해석할 때 주의할 점도 함께 적었습니다.</p>
                             <ul class="stack">
                                 <li>TensorFlow</li><li>LSTM</li><li>MVO</li>
                             </ul>
