@@ -176,7 +176,37 @@ img { max-width: 100%; display: block; }
 
 .intro-links a:hover { border-color: var(--ink); }
 
-/* ===== Home: work waterfall (the one loud element) ===== */
+.intro h1 small { font-size: var(--fs-lg); font-weight: 500; color: var(--ink-3); letter-spacing: 0; margin-left: 6px; }
+.intro-body { margin-top: 18px; max-width: 38em; }
+.intro-body p + p { margin-top: 10px; }
+
+/* ===== Home: proof (each figure links to how it was measured) ===== */
+.proof { margin-top: 44px; }
+.proof h2 { font-size: var(--fs-md); font-weight: 600; margin-bottom: 10px; }
+.proof ul { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; border-top: 2px solid var(--ink); }
+.proof li + li { border-left: 1px solid var(--rule); }
+.proof a { display: block; height: 100%; padding: 18px 20px 6px 0; }
+.proof li + li a { padding-left: 20px; }
+.proof strong { display: block; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+.proof span { display: block; margin-top: 6px; font-size: var(--fs-sm); font-weight: 500; line-height: 1.55; }
+.proof small { display: block; margin-top: 8px; font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.6; }
+.proof a:hover strong { color: var(--work); }
+
+@media (max-width: 640px) {
+    .proof ul { grid-template-columns: 1fr; }
+    .proof li + li { border-left: 0; border-top: 1px solid var(--rule); }
+    .proof a, .proof li + li a { padding: 14px 0; }
+}
+
+/* Featured project: role, problem, solution, result */
+.brief { margin-top: 14px; max-width: 720px; }
+.brief > div { display: grid; grid-template-columns: 64px 1fr; gap: 14px; padding: 5px 0; }
+.brief dt { font-size: var(--fs-sm); color: var(--ink-3); padding-top: 2px; }
+.brief dd { line-height: 1.7; }
+.archive { margin-top: 18px; font-size: var(--fs-sm); color: var(--ink-2); }
+.archive a { border-bottom: 1px solid var(--rule); }
+
+/* ===== Home: work waterfall ===== */
 .waterfall {
     margin-top: 44px;
     background: var(--surface);
@@ -782,9 +812,16 @@ tr:last-child td { border-bottom: 0; }
     .wf-bar { animation: none; }
     .intro { padding-top: 0; }
     .project-hero { padding-top: 0; }
-    .work-item, .screenshot-item, .image-block, .arch-item, .feature-list li, .layer, .flow, .waterfall, .formula, .info-box, tr, .school-project-images { break-inside: avoid; }
+    .work-item, .proof, .screenshot-item, .image-block, .arch-item, .feature-list li, .layer, .flow, .waterfall, .formula, .info-box, tr, .school-project-images { break-inside: avoid; }
     h2, h3 { break-after: avoid; }
     .flow { flex-wrap: nowrap; }
     .flow > li { flex: 1 1 0; min-width: 0; padding: 10px; font-size: 12.5px; }
     .footer { display: none; }
 }
+
+/* 접어 두는 상세 설명. 인쇄할 때는 main.js가 펼친다. */
+.more { margin: 20px 0; border: 1px solid var(--rule); border-radius: 8px; padding: 0 18px; }
+.more > summary { padding: 14px 0; cursor: pointer; font-weight: 600; }
+.more[open] > summary { border-bottom: 1px solid var(--rule); margin-bottom: 16px; }
+.hero-links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+@media print { .more { border: 0; padding: 0; } .more > summary { list-style: none; } }

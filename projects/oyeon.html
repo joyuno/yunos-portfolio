@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>오연(五緣) - 사주 기반 1일 1매칭 | 장윤호</title>
+    <title>오연(五緣): 사주 궁합 웹 서비스와 매칭 앱 | 장윤호</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -14,8 +14,8 @@
         <div class="container nav-inner">
             <a href="../index.html" class="nav-logo">yunho<span>.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html#career">경력</a></li>
-                <li><a href="../index.html#projects">프로젝트</a></li>
+                <li><a href="../index.html#projects">대표 프로젝트</a></li>
+                <li><a href="../index.html#career">경력·프로젝트</a></li>
                 <li class="nav-optional"><a href="../index.html#skills">기술</a></li>
                 <li><a href="../index.html#contact">연락처</a></li>
                 <li class="nav-optional"><a href="https://joyuno.github.io" target="_blank" rel="noopener noreferrer">블로그</a></li>
@@ -23,171 +23,137 @@
         </div>
     </nav>
 
-    <!-- Project Hero -->
     <section class="project-hero">
         <div class="container">
-            <a href="../index.html#projects" class="back-link">
+            <a href="../index.html#career" class="back-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                프로젝트
+                경력과 다른 프로젝트
             </a>
-            <span class="hero-label">Personal · AI Product · Mobile</span>
-            <h1>오연(五緣) — 사주 기반 1일 1매칭 소개팅 앱</h1>
-            <p class="subtitle">매일 오후 5~6시, 사주 궁합이 가장 좋은 단 한 명을 추천합니다. 궁합은 겉/속/성격 3축으로 보고 LLM이 자연어로 해설합니다. Flutter 단일 코드베이스로 iOS·Android·Web을 동시에 지원합니다. UI에는 먹·한지·인장 모티프를 썼습니다. 앱 출시에 앞서 같은 사주 엔진으로 웹 궁합 서비스 oyeon.app을 열어 운영하고 있습니다.</p>
+            <span class="hero-label">1인 개발 · 웹 서비스 운영 · 앱 출시 준비</span>
+            <h1>오연(五緣): 모델이 멈춰도 결과를 끝까지 보여 주는 사주 궁합 서비스</h1>
+            <p class="subtitle">생년월일로 두 사람의 궁합을 보는 웹 서비스 oyeon.app을 혼자 만들어 운영합니다. 계산은 규칙 엔진이, 문장은 LLM이 맡습니다. LLM이 실패하면 다른 모델과 규칙 문장으로 이어받습니다. 같은 엔진을 쓰는 하루 한 명 매칭 앱은 출시를 준비하고 있습니다.</p>
             <div class="project-badges">
                 <span class="badge">2026.04 ~ 현재</span>
-                <span class="badge">Flutter Multi-platform</span>
-                <span class="badge">사주 도메인 풀 구현</span>
-                <span class="badge">LLM 자연어 해설</span>
+                <span class="badge">1인 기획 · 개발 · 운영</span>
                 <span class="badge">oyeon.app 운영 중</span>
             </div>
-            <p style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px 22px;">
-                <a href="https://oyeon.app" target="_blank" rel="noopener noreferrer" class="project-link">
-                    oyeon.app
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
+            <p class="hero-links">
+                <a href="https://oyeon.app" target="_blank" rel="noopener noreferrer" class="project-link">oyeon.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </p>
         </div>
     </section>
 
-    <!-- Overview -->
     <section class="project-content-section">
         <div class="container">
-            <h2>Overview</h2>
-            <p>AI 사주 서비스와 소개팅 앱을 결합한 프로젝트입니다.</p>
-            <p>기존 소개팅 앱에는 세 가지 피로감이 있습니다. 외모 기반 무한 스와이프, 매칭마다 매번 처음부터 자기를 어필해야 하는 부담, 대화를 한참 나눈 뒤에야 성향이 맞는지 아는 비효율입니다. 이를 해결하려고 1일 1매칭 모델을 설계했습니다. 사주로 성격·궁합을 사전 판단하고 잘 맞는 한 명과만 대화를 시작합니다. 사주 콘텐츠 소비자에게는 결과를 보는 데서 끝나지 않고 잘 맞는 사람과 실제로 대화하는 데까지 이어지게 했습니다.</p>
-            <p>
-                BM은 단건 결제입니다. 매칭과 기본 사주 분석은 첫 2주 무료로 열어 두고 상호 매칭이 되면 둘 중 한 명의 ₩1,900 결제로 두 사람의 채팅이 함께 열립니다. 결제하지 않은 쪽도 채팅은 무료로 이어 가고 본인 시점 분석이 궁금하면 ₩900에 추가로 구매합니다.
-            </p>
-            <p>
-                자연어 해설처럼 LLM이 꼭 필요한 부분 외에는 사주 도메인 로직(천간·지지·지장간·60갑자·오행 상생상극·대운)을 백엔드에서 결정론적으로 처리하도록 풀 구현해 LLM 호출 비용을 최소화했습니다.
-            </p>
+            <h2>어떤 문제를 풀었나</h2>
+            <p>소개팅 앱에서는 사람을 끝없이 넘겨 보고 한참 대화한 뒤에야 성향이 맞는지 알게 됩니다. 오연은 사주 궁합으로 하루에 한 명만 추천하는 앱으로 시작했습니다. 사람이 모여야 하는 앱이라 수요부터 확인하려고 로그인 없이 궁합만 보는 웹 서비스를 11월에 먼저 열었습니다.</p>
+            <p>무료 화면에서 점수와 순위를 보고 상세 풀이는 990원 단건 결제로 엽니다. 혼자 운영하는 유료 서비스라 두 가지가 중요했습니다. LLM 비용이 매출을 넘지 않아야 하고 결제한 사람은 어떤 상황에서도 결과를 받아야 합니다.</p>
         </div>
     </section>
 
-    <!-- Web service -->
     <section class="project-content-section">
         <div class="container">
-            <h2>oyeon.app — 웹 궁합 서비스 (2026.11 ~ 운영 중)</h2>
-            <p>앱을 스토어에 내기 전에 수요부터 확인하려고, 로그인 없이 생년월일만으로 두 사람의 궁합을 보는 웹 서비스를 11월 10일에 열었습니다. 점수와 순위, 미리보기는 무료이고 상세 풀이는 990원 단건 결제로 엽니다.</p>
+            <h2>구조</h2>
+            <ol class="flow">
+                <li><b>계산</b><span>규칙 엔진이 사주와 궁합 점수를 계산</span></li>
+                <li><b>생성</b><span>계산된 사실만 LLM에 넘겨 문장 작성</span></li>
+                <li><b>검사</b><span>금지 표현, 반복, 사실과 어긋난 문장 검사</span></li>
+                <li><b>저장</b><span>같은 입력은 저장한 결과를 다시 사용</span></li>
+            </ol>
+            <p>사주와 점수를 LLM에 맡기지 않은 이유는 두 가지입니다. 같은 입력에는 같은 결과가 나와야 하고 계산에는 비용이 들지 않아야 합니다. "누가 더 좋아할까" 같은 결론도 코드가 정하고 LLM은 설명만 합니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="case-llm">
+        <div class="container">
+            <h2>사례 1. LLM 비용을 정해 두고 장애를 이어받게 했다</h2>
+            <div class="table-wrap"><table>
+                <thead><tr><th>상황</th><th>처리</th></tr></thead>
+                <tbody>
+                    <tr><td>평소</td><td>Claude API로 풀이 생성</td></tr>
+                    <tr><td>Claude API가 과부하로 거절</td><td>잠시 기다렸다가 다시 요청하고 화면에 상황을 안내</td></tr>
+                    <tr><td>그래도 실패하거나 하루 상한을 넘음</td><td>오픈소스 모델(Qwen3-30B)로 생성</td></tr>
+                    <tr><td>오픈소스 모델도 실패</td><td>규칙 엔진이 만든 문장으로 표시</td></tr>
+                </tbody>
+            </table></div>
             <ul class="feature-list">
-                <li><strong>결제와 풀이 생성</strong> — 결제 웹훅은 HMAC 서명과 시각을 검증한 뒤에만 기록하고, 결제가 확인된 풀이만 LLM으로 생성합니다. Claude API가 실패하거나 하루 상한을 넘으면 오픈소스 모델로, 그마저 실패하면 사주 엔진의 규칙 문장으로 내보냅니다.</li>
-                <li><strong>풀이 품질 검사</strong> — 금지 표현·권유형 끝맺음·반복을 검사해 걸린 문장만 바꿔 쓰고, 바꾼 횟수를 집계해 다음 프롬프트 수정에 씁니다.</li>
-                <li><strong>공유와 무료 이용권</strong> — 카카오톡 공유, 친구의 결제, 1분 설문으로 상세 풀이 1회권을 줍니다. 중복 수령은 브라우저 특징값·IP·네트워크 대역별 상한으로 막고, 결제·집계 API에는 IP별 분당 제한을 걸었습니다.</li>
-                <li><strong>운영 지표</strong> — 외부 분석 도구 없이 방문·행동을 직접 기록해 깔때기, 일별 추이, 유입 경로, 오류를 그래프로 봅니다. 설문 9문항은 창업 지원 서류의 고객 근거로 씁니다.</li>
-                <li><strong>시즌 콘텐츠와 검색 노출</strong> — 크리스마스 전 만나기 좋은 날, 단톡방 궁합표, 연예인 궁합을 붙였고, 구조화 데이터·사이트맵·IndexNow·llms.txt로 검색 노출을 관리합니다.</li>
+                <li><strong>같은 풀이를 두 번 만들지 않습니다</strong>프롬프트 버전, 모델, 계산 결과를 묶은 값으로 저장해 두고 다시 씁니다. 같은 풀이를 동시에 요청하면 먼저 온 요청만 만들고 나머지는 그 결과를 받습니다.</li>
+                <li><strong>대체 모델의 결과는 정식 결과로 저장하지 않습니다</strong>다음에 다시 열면 Claude로 한 번 더 시도합니다. 장애가 끝난 뒤에도 품질이 낮은 결과가 남는 일을 막으려고 했습니다.</li>
+                <li><strong>화면을 떠나도 생성을 끝냅니다</strong>결제한 사람이 창을 닫아도 서버는 생성을 마치고 저장합니다. 다시 들어오면 바로 볼 수 있습니다.</li>
             </ul>
         </div>
     </section>
 
-    <!-- Key Features -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-pay">
         <div class="container">
-            <h2>Key Features</h2>
+            <h2>사례 2. 결제 한 건에 이용권 한 장만 나가게 했다</h2>
+            <p>결제를 마치면 나오는 링크가 상품마다 고정돼 있었습니다. 완료 화면을 다시 열거나 링크를 공유하면 이용권이 새로 나왔습니다.</p>
+            <p>결제 버튼을 누를 때마다 결제 시작 기록을 하나 만들고 그 기록 하나를 이용권 한 장과 바꾸게 했습니다. 이미 쓴 기록은 데이터베이스에서 한 번에 확인하고 바꾸기 때문에 동시에 눌러도 한 장만 나갑니다. 결제 알림은 서명과 시각을 확인하고 같은 주문이 여러 번 와도 한 건으로 기록합니다.</p>
+            <p>이 방식을 넣자 이번에는 앱 안 브라우저에서 결제한 사람이 거절됐습니다. 결제가 끝나면 다른 브라우저로 열려 결제 시작 기록을 찾지 못한 것입니다. 결제 알림에 남은 기록과 짝을 지어 찾도록 고쳤습니다. 막는 규칙을 넣을 때는 정상 사용자가 걸리는 경우도 함께 봐야 한다는 것을 배웠습니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="case-calc">
+        <div class="container">
+            <h2>사례 3. 사주 계산을 외부 만세력과 대조했다</h2>
+            <p>처음에는 절기를 고정된 날짜로 계산해 절기 근처에 태어난 사람의 사주가 틀릴 수 있었습니다. 천문 계산으로 바꾸고 외부 만세력 라이브러리와 13,289건을 대조했습니다.</p>
             <ul class="feature-list">
-                <li><strong>1일 1매칭 모델</strong> — 매일 17~18시 알고리즘 기반 단 한 명 자동 추천, 무한 스와이프 없음.</li>
-                <li><strong>다축 궁합 분석</strong> — 겉궁합 / 속궁합(육체적·정신적) / 성격궁합 0~100점 + 주(柱)별 상세.</li>
-                <li><strong>사주 도메인 풀 구현</strong> — 천간 10 / 지지 12 / 지장간 / 60갑자 / 오행 상생상극 / 대운(10년 단위) / 입춘 보정.</li>
-                <li><strong>LLM 자연어 해설</strong> — 오픈소스 LLM으로 점수만이 아니라 왜 잘 맞는지를 문장으로 해설.</li>
-                <li><strong>실시간 1:1 채팅</strong> — 상호 매칭 후 한 명이 결제하면 두 사람 모두 WebSocket 채팅이 열림.</li>
-                <li><strong>지역 기반 매칭</strong> — 서울 25구 + 경기/인천 인접 구 단위.</li>
-                <li><strong>개인정보 안전 설계</strong> — 연락처 차단을 SHA256 해시로 처리해 원본은 저장하지 않음.</li>
+                <li><strong>무작위 날짜의 96.1%가 네 기둥 모두 일치했습니다</strong>일주와 시주는 모두 일치했습니다. 남은 차이는 대부분 절기가 바뀌는 순간에 몰려 있고 절기 시각을 정하는 관례가 서로 달라서 생깁니다.</li>
+                <li><strong>웹으로 옮긴 코드도 원본과 대조합니다</strong>Python 엔진을 JavaScript로 옮긴 뒤 4,000쌍의 점수가 원본과 같은지 테스트로 확인합니다.</li>
             </ul>
         </div>
     </section>
 
-    <!-- UI / Design Handoff -->
     <section class="project-content-section">
         <div class="container">
-            <h2>UI / Design Handoff</h2>
-            <p>
-                한지 크림, 먹빛, 단청 주홍, 금 4색과 데이터 시각화 전용 오행 5색, 緣 인장 모티프로 디자인 시스템을 구성했습니다.
-                타이포는 Pretendard와 Nanum Myeongjo를 씁니다. 40개 화면을 모두 실제 앱에서 캡처해 12쪽 핸드오프 문서(v2.0)로 정리했습니다.
-            </p>
+            <h2>앱과 화면</h2>
+            <p>앱은 Flutter로 iOS와 Android를 함께 만들고 있습니다. 하루 한 명 추천, 서로 수락하면 열리는 1대1 채팅, 연락처 차단을 구현했습니다. 앱 안의 LLM은 오픈소스 모델을 씁니다. 화면 40개는 12쪽 기획안으로 정리했습니다.</p>
             <div class="screenshot-gallery">
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-01.png" alt="UI/UX 기획안 01쪽: 표지" class="lightbox-img">
-                    <figcaption><strong>표지</strong> — 대표 화면 4장과 목차</figcaption>
+                    <img src="../assets/oyeon/page-02.png" alt="진입부터 대화까지의 사용자 흐름을 그린 기획안" class="lightbox-img">
+                    <figcaption><strong>사용자 흐름</strong> 진입부터 대화까지</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-02.png" alt="UI/UX 기획안 02쪽: 유저 플로우" class="lightbox-img">
-                    <figcaption><strong>유저 플로우</strong> — 진입부터 대화까지, 결제 분기와 병합</figcaption>
+                    <img src="../assets/oyeon/page-05.png" alt="오늘의 인연과 상호 매칭, 상대 프로필 화면" class="lightbox-img">
+                    <figcaption><strong>매칭</strong> 오늘의 인연, 상호 매칭, 상대 프로필</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-03.png" alt="UI/UX 기획안 03쪽: 화면: 진입" class="lightbox-img">
-                    <figcaption><strong>화면: 진입</strong> — 스플래시, 로그인, 본인 인증, 약관 8개 화면</figcaption>
+                    <img src="../assets/oyeon/page-06.png" alt="궁합 리포트와 결제, 채팅방 화면" class="lightbox-img">
+                    <figcaption><strong>궁합 · 결제 · 채팅</strong> 잠금과 해제, 리포트, 채팅방</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-04.png" alt="UI/UX 기획안 04쪽: 화면: 온보딩" class="lightbox-img">
-                    <figcaption><strong>화면: 온보딩</strong> — 기본정보, 성격 테스트, 지역 선택 5개 화면</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-05.png" alt="UI/UX 기획안 05쪽: 화면: 매칭" class="lightbox-img">
-                    <figcaption><strong>화면: 매칭</strong> — 오늘의 인연, 상호 매칭, 상대 프로필 6개 화면</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-06.png" alt="UI/UX 기획안 06쪽: 화면: 궁합·결제·채팅" class="lightbox-img">
-                    <figcaption><strong>화면: 궁합·결제·채팅</strong> — 잠금과 해제, 리포트 본문, 채팅방</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-07.png" alt="UI/UX 기획안 07쪽: 화면: 사주·운세·궁합 도구" class="lightbox-img">
-                    <figcaption><strong>화면: 사주·운세·궁합 도구</strong> — 내 사주팔자, 대운, 오늘의 운세, 직접 계산</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-08.png" alt="UI/UX 기획안 08쪽: 화면: 프로필·안전" class="lightbox-img">
-                    <figcaption><strong>화면: 프로필·안전</strong> — 프로필 편집, 사진 앨범, 본인 사진 인증, 신고, 연락처 차단</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-09.png" alt="UI/UX 기획안 09쪽: 관리자·화면 인벤토리" class="lightbox-img">
-                    <figcaption><strong>관리자·화면 인벤토리</strong> — 관리자 2개 화면, 40개 화면 목록, 내비게이션 맵</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-10.png" alt="UI/UX 기획안 10쪽: 결제 모델" class="lightbox-img">
-                    <figcaption><strong>결제 모델</strong> — 단건 ₩1,900과 2차 ₩900, 누가 무엇을 볼 수 있는지 정리한 상태표</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-11.png" alt="UI/UX 기획안 11쪽: 신뢰·안전" class="lightbox-img">
-                    <figcaption><strong>신뢰·안전</strong> — 안전장치 10종, 개인정보 수집·보관·파기, 위험별 대응</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-12.png" alt="UI/UX 기획안 12쪽: 디자인 시스템" class="lightbox-img">
-                    <figcaption><strong>디자인 시스템</strong> — 컬러, 오행, 타이포, 緣 인장, 간격과 모션, 카피 톤</figcaption>
+                    <img src="../assets/oyeon/page-10.png" alt="누가 무엇을 볼 수 있는지 정리한 결제 상태표" class="lightbox-img">
+                    <figcaption><strong>결제 모델</strong> 결제 상태에 따라 볼 수 있는 내용</figcaption>
                 </figure>
             </div>
-            <p style="margin-top: 1.5rem;">
-                <a href="../assets/oyeon/oyeon_uiux_v2.pdf" target="_blank" class="project-link">
-                    UI/UX 기획안 PDF 보기
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-            </p>
+            <p class="hero-links"><a href="../assets/oyeon/oyeon_uiux_v2.pdf" target="_blank" rel="noopener noreferrer" class="project-link">UI/UX 기획안 12쪽 PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></p>
         </div>
     </section>
 
-    <!-- Tech Stack -->
     <section class="project-content-section">
         <div class="container">
-            <h2>Tech Stack</h2>
+            <h2>운영하면서 정한 것과 남은 일</h2>
+            <ul class="feature-list">
+                <li><strong>걸린 문장만 다시 씁니다</strong>풀이 전체를 다시 만들면 비용이 두 배로 듭니다. 금지 표현이나 반복이 걸린 칸만 다시 쓰고 또 걸리면 그 문장을 빼거나 규칙 문장으로 바꿉니다.</li>
+                <li><strong>더 좋은 프롬프트라고 믿지 않고 비교합니다</strong>새 프롬프트로 쓴 풀이와 이전 풀이를 섞어 어느 쪽인지 알리지 않은 채 LLM에게 채점시켰더니 12대 3으로 이전 버전이 나았습니다. 그래서 새 버전의 방식을 바꿨습니다.</li>
+                <li><strong>방문과 오류를 직접 기록합니다</strong>외부 분석 도구 없이 방문, 이탈 단계, 유입 경로, 오류를 모아 다음에 고칠 것을 정합니다.</li>
+                <li><strong>대체 모델로 넘어간 비율은 아직 정리하지 못했습니다</strong>횟수는 세고 있지만 기간별 비율과 품질 차이까지 비교하지는 않았습니다. 앱 출시 전에 확인할 계획입니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="container">
+            <h2>기술 스택</h2>
             <div class="tech-stack-grid">
-                <div class="tech-group">
-                    <h4>Backend</h4>
-                    <p>FastAPI · SQLAlchemy · PostgreSQL · WebSocket · JWT · slowapi</p>
-                </div>
-                <div class="tech-group">
-                    <h4>Frontend</h4>
-                    <p>Flutter (iOS / Android / Web) · Provider · web_socket_channel · Phosphor Icons</p>
-                </div>
-                <div class="tech-group">
-                    <h4>AI / ML</h4>
-                    <p>오픈소스 LLM(앱) · Claude API + 오픈소스 모델 대체(웹)</p>
-                </div>
-                <div class="tech-group">
-                    <h4>Infra / Tools</h4>
-                    <p>Docker Compose · Cloudflare Pages·D1 · 자체 디자인 시스템</p>
-                </div>
+                <div class="tech-group"><h4>웹</h4><p>Cloudflare Pages · D1 · Workers AI · JavaScript</p></div>
+                <div class="tech-group"><h4>앱</h4><p>Flutter · FastAPI · PostgreSQL · WebSocket</p></div>
+                <div class="tech-group"><h4>AI</h4><p>Claude API(웹) · 오픈소스 LLM(앱, 웹 대체 모델)</p></div>
+                <div class="tech-group"><h4>검증</h4><p>pytest · Node 테스트 · 만세력 교차 검증</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 장윤호</p>

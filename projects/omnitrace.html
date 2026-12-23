@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OmniTrace AI 어시스턴트 | 장윤호</title>
+    <title>OmniTrace: 폐쇄망 APM을 위한 LLM 어시스턴트와 평가 시스템 | 장윤호</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -14,8 +14,8 @@
         <div class="container nav-inner">
             <a href="../index.html" class="nav-logo">yunho<span>.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html#career">경력</a></li>
-                <li><a href="../index.html#projects">프로젝트</a></li>
+                <li><a href="../index.html#projects">대표 프로젝트</a></li>
+                <li><a href="../index.html#career">경력·프로젝트</a></li>
                 <li class="nav-optional"><a href="../index.html#skills">기술</a></li>
                 <li><a href="../index.html#contact">연락처</a></li>
                 <li class="nav-optional"><a href="https://joyuno.github.io" target="_blank" rel="noopener noreferrer">블로그</a></li>
@@ -23,18 +23,15 @@
         </div>
     </nav>
 
-    <!-- Project Hero -->
     <section class="project-hero">
         <div class="container">
-            <a href="../index.html#career" class="back-link">
+            <a href="../index.html#projects" class="back-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                경력
+                대표 프로젝트
             </a>
-            <span class="hero-label">테라시스 · 온프레미스 APM · AI 어시스턴트</span>
-            <h1>OmniTrace AI 어시스턴트</h1>
-            <p class="subtitle">
-                서버 운영자가 "방금 장애 원인이 뭐야?"라고 물으면 쌓인 모니터링 데이터를 조회해 답하는 AI 어시스턴트입니다. 외부 API를 쓸 수 없는 고객 환경에 설치하는 제품이라 GPU 한 장에서 도는 모델로 만들었습니다. 질문을 이해해 데이터를 찾고 답을 검사하는 AI 기능, 답이 맞는지 시험하는 환경, 알림 엔진을 맡았고, 고객 환경과 예산에 맞춘 이중화 구성과 증설 구조는 팀과 함께 설계했습니다.
-            </p>
+            <span class="hero-label">테라시스 · 온프레미스 APM</span>
+            <h1>OmniTrace: 폐쇄망 APM을 위한 LLM 어시스턴트와 평가 시스템</h1>
+            <p class="subtitle">서버 운영자가 "방금 장애 원인이 뭐야?"라고 물으면 쌓인 모니터링 데이터를 조회해 답하는 AI 어시스턴트입니다. 외부 API를 쓸 수 없는 고객 환경에 설치하는 제품이라 GPU 한 장에서 도는 모델로 만들었습니다. AI 기능과 답변 평가, 알림 엔진을 맡았고 이중화와 증설 구조는 팀과 함께 설계했습니다.</p>
             <div class="project-badges">
                 <span class="badge">2026.02 ~ 현재</span>
                 <span class="badge">AI 기능 · 평가 · 알림 엔진 담당</span>
@@ -44,7 +41,18 @@
         </div>
     </section>
 
-    <!-- Problem -->
+    <section class="project-content-section">
+        <div class="container">
+            <h2>한눈에 보기</h2>
+            <ul class="feature-list">
+                <li><strong><a href="#case-grader">답이 아니라 채점기가 틀렸습니다</a></strong>점수가 오르내리는 이유를 따라가 채점기의 오류 세 가지를 찾았습니다. 채점기를 먼저 바로잡아, 그 뒤의 수정이 효과가 있었는지 구분할 수 있게 했습니다.</li>
+                <li><strong><a href="#case-rca">처음 보는 시스템의 원인 적중, 18건 중 4건 → 13건</a></strong>정답이 공개된 장애 데이터를 다시 흘려 시험했습니다. 13건은 틀린 사례를 고친 뒤 같은 데이터로 다시 잰 값입니다.</li>
+                <li><strong><a href="#case-routing">하이브리드 라우팅은 재 보고 넣지 않았습니다</a></strong>질문 분류에 하이브리드 검색을 쓰면 92.9%에서 75.7%로 떨어져 지금 방식을 유지했습니다.</li>
+                <li><strong><a href="#case-ha">고객마다 다른 예산과 서버에 맞춰 설계했습니다</a></strong>서버가 늘어도 검색 코드를 바꾸지 않는 구조와 예산별 이중화 구성을 팀과 함께 설계했습니다. 지금은 시험을 준비하고 있습니다.</li>
+            </ul>
+        </div>
+    </section>
+
     <section class="project-content-section">
         <div class="container">
             <h2>문제와 제약</h2>
@@ -54,13 +62,12 @@
             <p>만들면서 계속 부딪힌 제약은 세 가지였습니다.</p>
             <ul class="feature-list">
                 <li><strong>외부 API를 쓸 수 없습니다</strong>고객 환경이 폐쇄망이라 GPU 한 장에서 도는 26B 모델로 해결해야 했습니다. 모델을 여러 번 부르면 답이 늦어지고, 여러 사람이 함께 쓸 때 처리할 수 있는 양도 줄어듭니다.</li>
-                <li><strong>같은 질문에 다른 답이 나옵니다</strong>온도를 0으로 두고 seed를 고정해도 답이 달라졌고, 모델 서버 쪽 문제라 설정으로는 없앨 수 없었습니다. 고친 덕에 점수가 올랐는지 우연인지 구분할 수 없었습니다.</li>
+                <li><strong>같은 질문에 다른 답이 나옵니다</strong>온도를 0으로 두고 seed를 고정해도 답이 달라졌습니다. 모델을 연결하는 게이트웨이가 seed를 반영하지 않아 설정으로는 없앨 수 없었습니다. 고친 덕에 점수가 올랐는지 우연인지 구분할 수 없었습니다.</li>
                 <li><strong>틀린 숫자는 답이 없는 것보다 나쁩니다</strong>운영자는 답을 보고 서버를 만지므로 데이터가 없으면 없다고 말해야 합니다.</li>
             </ul>
         </div>
     </section>
 
-    <!-- Role -->
     <section class="project-content-section">
         <div class="container">
             <h2>맡은 범위</h2>
@@ -77,7 +84,6 @@
         </div>
     </section>
 
-    <!-- Architecture -->
     <section class="project-content-section">
         <div class="container">
             <h2>구조와 고르지 않은 대안</h2>
@@ -103,10 +109,12 @@
         </div>
     </section>
 
-    <!-- Case 1 -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-grader">
         <div class="container">
             <h2>사례 1. 맞은 답을 틀렸다고 매기던 채점기를 찾아 고쳤다</h2>
+            <p>
+                처음 만든 평가셋은 질문 하나를 SQL 하나로 바꾸는 문제였고 금방 100%가 나왔습니다. 모두 맞히는 시험으로는 무엇이 나아졌는지 알 수 없습니다. 그래서 앞 대화를 이어받는 질문, "그 서비스"처럼 지시어가 있는 질문, 의도가 여러 개 섞인 질문으로 평가셋을 넓혔습니다.
+            </p>
             <p>
                 AI를 고칠 때마다 정말 나아졌는지 알아야 했습니다. 그래서 질문 178개에서 분류, 숫자 근거, 지시어, 위젯, 문맥 검사를 모두 통과한 비율을 재면서 어시스턴트를 고쳤습니다. 앞의 네 가지는 규칙으로 채점하고 문맥은 LLM이 판정합니다. 처음에는 지식 카드와 프롬프트를 보강해 점수를 올렸지만 곧 제자리를 맴돌았습니다. 한 라운드에 10건이 고쳐지면 10건이 깨졌고 깨진 질문은 대부분 수정과 상관이 없었습니다. 측정이 흔들리는 폭이 개선 폭보다 컸습니다.
             </p>
@@ -137,8 +145,7 @@
         </div>
     </section>
 
-    <!-- Case 2 -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-rca">
         <div class="container">
             <h2>사례 2. 공개 장애 데이터를 다시 흘려 원인 분석을 시험했다</h2>
             <p>
@@ -161,7 +168,7 @@
                     <tr class="highlight-row"><td><strong>코드 결함 2회차(RE3)</strong></td><td>-</td><td><strong>18</strong></td><td>고치기 전에 고정해 두고 한 번만 실행한 검증용</td></tr>
                 </tbody>
             </table></div>
-            <p class="image-caption">단위는 건입니다. 앞의 세 시스템은 장애 여섯 종류마다 서비스 세 개씩 골랐습니다. 2회차를 뺀 네 줄의 고친 뒤 값은 결과를 보고 고친 다음 같은 데이터로 다시 잰 것입니다. 쇼핑몰과 기차 예매의 처음 값은 채점 기준을 더 엄격하게 바꾸기 전에 쟀습니다.</p>
+            <p class="image-caption">단위는 건입니다. 앞의 세 시스템은 장애 여섯 종류마다 서비스 세 개씩 골랐습니다. 2회차를 뺀 네 줄의 고친 뒤 값은 결과를 보고 고친 다음 같은 데이터로 다시 잰 것입니다. 쇼핑몰과 기차 예매의 처음 값은 지금보다 후한 기준으로 쟀습니다.</p>
             <p>
                 개발용에서 17건을 맞힌 뒤 처음 보는 시스템을 넣자 18건 중 4건만 맞았습니다. 이 결과가 없었으면 다 됐다고 생각했을 겁니다. 틀린 사례를 따라가며 찾은 원인은 특정 데이터에만 맞는 문제가 아니었습니다.
             </p>
@@ -176,100 +183,9 @@
         </div>
     </section>
 
-    <!-- Case 3 -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-routing">
         <div class="container">
-            <h2>사례 3. 대응 절차는 모델이 쓰지 않게 했다</h2>
-            <p>
-                "이 알림 뜨면 뭐부터 해?"라는 질문에는 장애 대응 절차서인 런북으로 답합니다. 모델이 절차를 풀어 쓰면 단계가 빠지거나 없는 명령이 섞일 수 있습니다. 그래서 승인된 런북의 단계는 코드가 원문 그대로 보여 주고 모델은 먼저 볼 단계와 그 이유 한 문장만 쓰게 했습니다. 이유에 런북에 없는 조치가 들어가면 버리고 규칙으로 만든 문장을 씁니다.
-            </p>
-            <p>
-                80문항으로 두 가지를 확인했습니다. 런북이 있는 질문에서는 모두 맞는 런북을 찾았고, 없는 조치를 지어낸 답은 없었습니다. 이 중 20문항은 개발하면서 보지 않은 말투로 따로 만들었습니다.
-            </p>
-            <div class="screenshot-gallery">
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/assistant_runbook_top.png" alt="CPU 알림이 오면 무엇부터 하는지 묻자 AI 어시스턴트가 대응 절차 후보 3개를 제시하고, 하나를 고르자 승인된 절차를 단계별로 보여 준 화면" class="lightbox-img">
-                    <figcaption><strong>대응 절차 답변</strong> CPU 알림에 무엇부터 할지 묻자 가까운 절차 3개를 먼저 제시합니다. 하나를 고르면 승인된 절차의 단계를 원문 그대로 보여 줍니다. 이 화면의 "먼저 볼 단계" 문장은 모델이 아니라 규칙이 만들었습니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/runbook_detail.png" alt="md 원문과 단계별로 나뉜 대응 절차를 나란히 보여 주는 상세 화면" class="lightbox-img">
-                    <figcaption><strong>대응 절차 상세</strong> md로 올린 절차를 단계, 명령, 기대 결과로 나눠 보여 줍니다. 고쳐서 다시 올리면 새 초안이 됩니다.</figcaption>
-                </figure>
-            </div>
-            <p class="image-caption">시험 환경에서 찍은 실제 제품 화면이고 데이터도 시험용입니다. 고객사와 서비스 이름은 바꿨습니다.</p>
-        </div>
-    </section>
-
-    <!-- Case 4 -->
-    <section class="project-content-section">
-        <div class="container">
-            <h2>사례 4. 알림 시나리오 엔진과 탐지 방식</h2>
-            <p>
-                지표 하나가 임계치를 넘을 때마다 발생하는 알림 대신, 여러 신호를 조건으로 묶어 상황 단위로 알리는 엔진을 Go로 만들었습니다. 운영자는 편집 화면에서 조건을 고친 뒤 저장하기 전에 지난 데이터로 알림이 몇 번 발생했을지 미리 봅니다.
-            </p>
-            <ul class="feature-list">
-                <li><strong>평가 한 번에 걸리는 시간</strong>1분마다 도는 평가가 느릴 때 6.2초(p95)까지 걸려 목표 5초를 넘었습니다. 신호를 네 개까지 동시에 읽고 오래 비어 있는 신호는 5분에 한 번만 읽게 해 1.4초로 줄였습니다.</li>
-                <li><strong>탐지율과 오탐 사이</strong>지난 장애 데이터로 돌려 보니 서비스가 완전히 멈춘 12건은 1분 안에 모두 잡았습니다. 임계치를 낮추면 일부만 느려지는 장애까지 더 잡을 수 있지만 정상 상태에서도 알림이 발생해 오탐이 늘어납니다. 운영자가 알림을 믿을 수 있어야 하므로 임계치를 낮추지 않았습니다.</li>
-            </ul>
-            <h3>고정 임계치가 놓치는 장애를 위해 탐지 방식을 더했습니다</h3>
-            <p>
-                고정 임계치는 시간대마다 달라지는 기준선을 모릅니다. 서버 열 대가 함께 40%인데 한 대만 92%인 상황도 임계치를 넘기 전에는 보지 못합니다. 그래서 같은 엔진에 기준선 대비, 오류 예산 소진율, 고갈 예측, 수준 변화, 새 오류 로그 패턴, 수신 끊김, 클러스터 비교를 넣고 여러 신호를 한꺼번에 보는 Isolation Forest와 PCA도 더했습니다. 모두 Go 엔진 안에서 돌아 Python 학습기나 컨테이너를 따로 두지 않습니다.
-            </p>
-            <ul class="feature-list">
-                <li><strong>학습형 신호만으로는 심각 등급을 주지 않습니다</strong>머신러닝 조건만으로 된 시나리오는 경고까지만 내고 심각으로 저장하려 하면 막습니다. 심각은 고정 임계치나 소진율 같은 규칙 조건이 함께 맞아야 냅니다. 첫 모델은 7일 이상 시범 탐지로 돌려 알림을 제품 안에만 남기고 외부 채널로 보내지 않습니다.</li>
-                <li><strong>탐지 방식마다 요약 카드의 그래프가 다릅니다</strong>엔진이 매분 대상별 판정을 기록하고 카드는 그 기록만 읽습니다. 화면이 값을 다시 계산하지 않으니 카드의 빨간 표시와 실제 알림이 어긋나지 않습니다. 기준선 방식은 시간대별 기준선 범위를 띠로 깔고 벗어난 점만 칠합니다. 소진율은 짧은 창과 긴 창의 소진 배수를 두 선으로, 고갈 예측은 지금 추세를 이은 점선과 한도 도달 예상 시각으로 보여 줍니다. 엔진이 계산하지 않는 남은 오류 예산과 예측 신뢰 구간은 그리지 않았습니다.</li>
-                <li><strong>머신러닝 설정 화면</strong>기본값을 한 곳에서 정하고 시나리오에서 따로 정한 값이 있으면 그 값을 먼저 씁니다. 저장하기 전에 영향받는 시나리오를 보여 줍니다. 운영자는 모델 현황에서 다시 학습, 정식 탐지 전환, 전환 미루기를 누를 수 있습니다. 관리자는 학습에서 뺄 날짜를 정하거나 정한 날까지 재학습을 멈출 수 있습니다.</li>
-                <li><strong>새 모델이 알림을 늘리면 바로 바꾸지 않습니다</strong>정기 재학습한 모델은 최근 7일을 다시 돌려 쓰던 모델과 비교합니다. 놓친 실제 장애가 늘거나, 오탐이 20% 넘게 늘거나, 알림 수가 50% 넘게 늘면 쓰던 모델을 그대로 두고 운영자 승인을 기다립니다. 데이터가 3일 넘게 끊긴 대상은 끊기기 전 데이터로 다시 학습하지 않고 정식 탐지 전환에서도 뺍니다.</li>
-            </ul>
-            <div class="screenshot-gallery">
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/scenario_summary_baseline.png" alt="서비스별 판정 격자와 p95 응답 시간의 기준선 범위를 보여 주는 시나리오 요약 화면" class="lightbox-img">
-                    <figcaption><strong>기준선 대비</strong> 위 격자는 서비스마다 1분 단위로 내린 판정입니다. 아래 그래프에서 띠는 기준선 범위이고 선은 실제 p95입니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/scenario_summary_burn.png" alt="서비스별 에러율 소진율을 짧은 창과 긴 창 두 선으로 보여 주는 시나리오 요약 화면" class="lightbox-img">
-                    <figcaption><strong>에러율 소진율</strong> 에러율이 허용치의 몇 배인지 짧은 창은 실선, 긴 창은 점선으로 그립니다. 가로 점선은 14.4배와 6배 기준입니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/scenario_summary_forecast.png" alt="서버 디스크 사용률과 예측 점선, 한도 도달 예상 시각을 보여 주는 시나리오 요약 화면" class="lightbox-img">
-                    <figcaption><strong>디스크 고갈 예측</strong> 지금 추세를 점선으로 잇고 한도에 닿을 시각을 알려 줍니다. 이 화면에서는 서버 한 대가 약 3일 뒤로 나왔습니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/scenario_summary_ml.png" alt="Isolation Forest의 학습 상태, 서버별 이상 판정 격자, 신호별 막대를 보여 주는 시나리오 요약 화면" class="lightbox-img">
-                    <figcaption><strong>Isolation Forest</strong> CPU, 메모리 같은 여러 신호를 함께 보고 이상으로 판정한 시간을 빨갛게 칠합니다. 아래 막대는 판정에 영향을 준 신호입니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/scenario_editor.png" alt="신호, 탐지 방식, 민감도, 임계치를 고르는 시나리오 편집 화면" class="lightbox-img">
-                    <figcaption><strong>시나리오 편집</strong> 신호마다 탐지 방식과 민감도, 임계치를 고릅니다. 추가 확인에 넣은 지표는 알림이 발생했을 때 함께 볼 뿐 알림 조건에는 들어가지 않습니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/ml_template_summary.png" alt="서버 종합 이상 템플릿으로 새 시나리오를 만들 때 신호와 학습 일정이 채워진 화면" class="lightbox-img">
-                    <figcaption><strong>머신러닝 템플릿</strong> 템플릿을 고르면 함께 볼 신호 4개와 학습, 시범 탐지, 정식 탐지 일정이 채워집니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/ml_model_status.png" alt="시나리오별 모델의 학습, 시범 탐지, 정식 탐지 단계와 데이터가 끊긴 대상을 보여 주는 표" class="lightbox-img">
-                    <figcaption><strong>모델 현황</strong> 대상마다 학습, 시범 탐지, 정식 탐지 중 어느 단계인지 보여 줍니다. 데이터가 끊긴 대상과 다음 학습 시각도 여기서 봅니다.</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/omnitrace/ml_settings.png" alt="민감도, 학습 기간, 재학습 주기, 시범 탐지 기간의 기본값을 정하는 머신러닝 설정 화면" class="lightbox-img">
-                    <figcaption><strong>머신러닝 설정</strong> 민감도, 학습 기간, 재학습 주기, 시범 탐지 기간의 기본값을 정합니다.</figcaption>
-                </figure>
-            </div>
-            <p class="image-caption">시험 환경에서 찍은 실제 제품 화면이고 데이터도 시험용입니다. 고객사와 서비스 이름은 바꿨습니다.</p>
-            <p>
-                AI 어시스턴트도 이 엔진의 판정을 읽어 답합니다. "지금 발생 중인 시나리오 알려줘"처럼 상태를 묻는 질문만 이 경로로 받고 "왜 떴어?"처럼 원인을 묻는 질문은 원인 분석으로 보냅니다. 상태와 대상, 시각은 코드가 엔진 값으로 모으고 모델은 문장만 씁니다. 엔진 값에 없는 숫자나 시각을 쓰거나 발생 중인 대상을 정상이라고 쓴 문장은 버리고 코드가 만든 문장을 냅니다. 시범 탐지 알림은 발생한 알림 수에 넣지 않고 따로 셉니다. 모델이 시범 탐지 안내를 빠뜨린 적이 있어 이 안내와 조회 기간은 코드가 답 끝에 붙입니다.
-            </p>
-            <figure class="image-block">
-                <img src="../assets/omnitrace/assistant_scenario_status.png" alt="지금 발생 중인 시나리오를 묻자 AI 어시스턴트가 시나리오, 등급, 발생 대상, 시작 시각을 표로 답한 화면" class="lightbox-img">
-                <figcaption class="image-caption">발생 중인 시나리오를 묻자 엔진의 판정을 읽어 문장과 표로 답한 화면입니다. 시험 환경이라 표에 "테스트"라는 시험용 시나리오도 보입니다. 고객사와 서비스 이름은 바꿨습니다.</figcaption>
-            </figure>
-        </div>
-    </section>
-
-    <!-- Case 5 -->
-    <section class="project-content-section">
-        <div class="container">
-            <h2>사례 5. 라우팅에 하이브리드 검색을 넣지 않았다</h2>
+            <h2>사례 3. 라우팅에 하이브리드 검색을 넣지 않았다</h2>
             <p>
                 질문이 어느 경로로 갈지는 규칙이 먼저 정하고 규칙이 못 정한 질문은 라우터 모델이 정합니다. 시나리오 이름과 지표 이름이 겹쳐 상태 질문과 지표 질문이 섞이는 일이 있었습니다. 지식 카드 검색에 이미 쓰던 BM25+임베딩 하이브리드 검색(RRF)을 라우팅에도 쓰면 나아질지, 넣기 전에 먼저 쟀습니다. 질문 264개를 개발용 194개와 따로 둔 70개로 나누고 검색 예문은 개발용에서만 뽑았습니다.
             </p>
@@ -284,7 +200,7 @@
             </table></div>
             <p class="image-caption">단위는 맞힌 문항 수입니다. 아래 세 줄은 시험만 하고 넣지 않은 방식입니다. 질문은 규칙을 다듬을 때도 본 질문 뱅크에서 뽑아서 라우터 모델의 점수가 실제보다 높게 나올 수 있습니다.</p>
             <ul class="feature-list">
-                <li><strong>합쳐도 나아지지 않았습니다</strong>따로 둔 문항에서 BM25와 임베딩을 합친 결과가 BM25 하나와 같았습니다. 예문을 73개에서 146개로 늘려도 규칙이 놓친 50문항 중 검색이 맞힌 수는 32개와 31개로 거의 그대로였습니다. 모델의 답을 검색 결과로 뒤집어 보기도 했지만 어느 기준에서도 고친 답보다 망친 답이 많았습니다.</li>
+                <li><strong>합쳐도 나아지지 않았습니다</strong>따로 둔 문항에서 BM25와 임베딩을 합친 결과가 BM25 하나와 같았습니다. 예문을 73개에서 146개로 늘려도 검색이 맞힌 문항 수는 거의 그대로였습니다. 모델의 답을 검색 결과로 뒤집어 보기도 했지만 어느 기준에서도 고친 답보다 망친 답이 많았습니다.</li>
                 <li><strong>라우팅은 주제가 아니라 의도를 가릅니다</strong>시나리오 상태 질문과 지표 질문은 이름이 겹치고 "시나리오", "떠 있어" 같은 낱말 하나가 둘을 가릅니다. "호스트 자원 고갈 알림 뜨면 뭐부터 해?"는 대응 절차 질문인데 검색은 지표 조회와 시나리오 상태에 거의 같은 점수(0.089, 0.087)를 줬습니다. 라우터 모델은 경로와 함께 출력 형식, 기간 같은 파라미터, 하위 질문까지 내지만 검색은 경로만 줍니다.</li>
             </ul>
             <p>
@@ -293,10 +209,9 @@
         </div>
     </section>
 
-    <!-- Case 6 -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-ha">
         <div class="container">
-            <h2>사례 6. 고객 규모와 예산이 달라도 같은 제품을 설치하도록 설계했다</h2>
+            <h2>사례 4. 고객 규모와 예산이 달라도 같은 제품을 설치하도록 설계했다</h2>
             <p>
                 고객사마다 데이터 규모와 서버 사양, 증설에 쓸 수 있는 비용이 다릅니다. 서버 대수와 복제 수준이 고객마다 달라져도 제품 코드는 그대로 쓰도록 저장소 구조와 이중화 구성을 팀과 함께 설계했습니다.
             </p>
@@ -323,17 +238,113 @@
                 <li><strong>서버를 한 대만 쓰는 경우</strong>같은 서버 안에 복제본을 두면 VM 장애와 롤링 업그레이드 중 중단까지만 막을 수 있습니다. 서버가 고장 나면 복제본도 함께 멈춥니다. 메모리가 모자라 복제본을 둘 수 없으면 복제 대신 디스크 미러와 백업으로 데이터를 지킵니다.</li>
                 <li><strong>Keeper는 3대</strong>복제를 조율하는 Keeper는 두 대면 한 대만 멈춰도 과반이 깨지므로 세 대로 정했습니다.</li>
             </ul>
-            <h3>증설과 장애 대응도 문서로 정리했습니다</h3>
+            <details class="more">
+                <summary>증설·장애 대응 문서</summary>
             <p>
                 서버 대수별 구축 기준서를 만들었습니다. 증설과 장애 대응을 맡을 운영 도구(Cluster Manager)는 배치 최적화, Replica 이동, 새 노드의 수집 비율을 점진적으로 올리는 기능, 장애 때 자원 재분배의 4개 모듈로 명세를 정리했습니다. 대안을 비교하고 기준서와 명세의 초안을 쓸 때 AI 도구를 썼습니다. 비용과 확장성 조건은 직접 정했고 구성은 팀과 함께 정했습니다.
             </p>
+            </details>
             <p>
                 설계까지 마쳤고 현재 서버에서 시험을 준비하고 있습니다. HAProxy와 ClickHouse 복제는 팀과 함께 설계했고 구현은 하지 않았습니다.
             </p>
         </div>
     </section>
 
-    <!-- RAG -->
+    <section class="project-content-section" id="case-runbook">
+        <div class="container">
+            <h2>사례 5. 대응 절차는 모델이 쓰지 않게 했다</h2>
+            <p>
+                "이 알림 뜨면 뭐부터 해?"라는 질문에는 장애 대응 절차서인 런북으로 답합니다. 모델이 절차를 풀어 쓰면 단계가 빠지거나 없는 명령이 섞일 수 있습니다. 그래서 승인된 런북의 단계는 코드가 원문 그대로 보여 주고 모델은 먼저 볼 단계와 그 이유 한 문장만 쓰게 했습니다. 이유에 런북에 없는 조치가 들어가면 버리고 규칙으로 만든 문장을 씁니다.
+            </p>
+            <p>
+                80문항으로 두 가지를 확인했습니다. 런북이 있는 질문에서는 모두 맞는 런북을 찾았고, 없는 조치를 지어낸 답은 없었습니다. 이 중 20문항은 개발하면서 보지 않은 말투로 따로 만들었습니다.
+            </p>
+            <div class="screenshot-gallery">
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/assistant_runbook_top.png" alt="CPU 알림이 오면 무엇부터 하는지 묻자 AI 어시스턴트가 대응 절차 후보 3개를 제시하고, 하나를 고르자 승인된 절차를 단계별로 보여 준 화면" class="lightbox-img">
+                    <figcaption><strong>대응 절차 답변</strong> CPU 알림에 무엇부터 할지 묻자 가까운 절차 3개를 먼저 제시합니다. 하나를 고르면 승인된 절차의 단계를 원문 그대로 보여 줍니다. 이 화면의 "먼저 볼 단계" 문장은 모델이 아니라 규칙이 만들었습니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/runbook_detail.png" alt="md 원문과 단계별로 나뉜 대응 절차를 나란히 보여 주는 상세 화면" class="lightbox-img">
+                    <figcaption><strong>대응 절차 상세</strong> md로 올린 절차를 단계, 명령, 기대 결과로 나눠 보여 줍니다. 고쳐서 다시 올리면 새 초안이 됩니다.</figcaption>
+                </figure>
+            </div>
+            <p class="image-caption">시험 환경에서 찍은 실제 제품 화면이고 데이터도 시험용입니다. 고객사와 서비스 이름은 바꿨습니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="case-alert">
+        <div class="container">
+            <h2>사례 6. 알림 시나리오 엔진과 탐지 방식</h2>
+            <p>
+                지표 하나가 임계치를 넘을 때마다 발생하는 알림 대신, 여러 신호를 조건으로 묶어 상황 단위로 알리는 엔진을 Go로 만들었습니다. 운영자는 편집 화면에서 조건을 고친 뒤 저장하기 전에 지난 데이터로 알림이 몇 번 발생했을지 미리 봅니다.
+            </p>
+            <ul class="feature-list">
+                <li><strong>평가 한 번에 걸리는 시간</strong>1분마다 도는 평가가 느릴 때 6.2초(p95)까지 걸려 목표 5초를 넘었습니다. 신호를 네 개까지 동시에 읽고 오래 비어 있는 신호는 5분에 한 번만 읽게 해 1.4초로 줄였습니다.</li>
+                <li><strong>탐지율과 오탐 사이</strong>지난 장애 데이터로 돌려 보니 서비스가 완전히 멈춘 12건은 1분 안에 모두 잡았습니다. 임계치를 낮추면 일부만 느려지는 장애까지 더 잡을 수 있지만 정상 상태에서도 알림이 발생해 오탐이 늘어납니다. 운영자가 알림을 믿을 수 있어야 하므로 임계치를 낮추지 않았습니다.</li>
+            </ul>
+            <h3>고정 임계치가 놓치는 장애를 위해 탐지 방식을 더했습니다</h3>
+            <p>
+                고정 임계치는 시간대마다 달라지는 기준선을 모릅니다. 서버 열 대가 함께 40%인데 한 대만 92%인 상황도 임계치를 넘기 전에는 보지 못합니다. 그래서 같은 엔진에 기준선 대비, 오류 예산 소진율, 고갈 예측, 수준 변화, 새 오류 로그 패턴, 수신 끊김, 클러스터 비교를 넣고 여러 신호를 한꺼번에 보는 Isolation Forest와 PCA도 더했습니다. 모두 Go 엔진 안에서 돌아 Python 학습기나 컨테이너를 따로 두지 않습니다.
+            </p>
+            <ul class="feature-list">
+                <li><strong>학습형 신호만으로는 심각 등급을 주지 않습니다</strong>머신러닝 조건만으로 된 시나리오는 경고까지만 내고 심각으로 저장하려 하면 막습니다. 심각은 고정 임계치나 소진율 같은 규칙 조건이 함께 맞아야 냅니다. 첫 모델은 7일 이상 시범 탐지로 돌려 알림을 제품 안에만 남기고 외부 채널로 보내지 않습니다.</li>
+                <li><strong>새 모델이 알림을 늘리면 바로 바꾸지 않습니다</strong>정기 재학습한 모델은 최근 7일을 다시 돌려 쓰던 모델과 비교합니다. 놓친 실제 장애가 늘거나, 오탐이 20% 넘게 늘거나, 알림 수가 50% 넘게 늘면 쓰던 모델을 그대로 두고 운영자 승인을 기다립니다. 데이터가 3일 넘게 끊긴 대상은 끊기기 전 데이터로 다시 학습하지 않고 정식 탐지 전환에서도 뺍니다.</li>
+            </ul>
+            <div class="screenshot-gallery">
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/scenario_summary_baseline.png" alt="서비스별 판정 격자와 p95 응답 시간의 기준선 범위를 보여 주는 시나리오 요약 화면" class="lightbox-img">
+                    <figcaption><strong>기준선 대비</strong> 위 격자는 서비스마다 1분 단위로 내린 판정입니다. 아래 그래프에서 띠는 기준선 범위이고 선은 실제 p95입니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/scenario_summary_ml.png" alt="Isolation Forest의 학습 상태, 서버별 이상 판정 격자, 신호별 막대를 보여 주는 시나리오 요약 화면" class="lightbox-img">
+                    <figcaption><strong>Isolation Forest</strong> CPU, 메모리 같은 여러 신호를 함께 보고 이상으로 판정한 시간을 빨갛게 칠합니다. 아래 막대는 판정에 영향을 준 신호입니다.</figcaption>
+                </figure>
+            </div>
+            <details class="more">
+                <summary>탐지 방식별 화면과 머신러닝 설정</summary>
+            <ul class="feature-list">
+                <li><strong>탐지 방식마다 요약 카드의 그래프가 다릅니다</strong>엔진이 매분 대상별 판정을 기록하고 카드는 그 기록만 읽습니다. 화면이 값을 다시 계산하지 않으니 카드의 빨간 표시와 실제 알림이 어긋나지 않습니다. 기준선 방식은 시간대별 기준선 범위를 띠로 깔고 벗어난 점만 칠합니다. 소진율은 짧은 창과 긴 창의 소진 배수를 두 선으로, 고갈 예측은 지금 추세를 이은 점선과 한도 도달 예상 시각으로 보여 줍니다. 엔진이 계산하지 않는 남은 오류 예산과 예측 신뢰 구간은 그리지 않았습니다.</li>
+                <li><strong>머신러닝 설정 화면</strong>기본값을 한 곳에서 정하고 시나리오에서 따로 정한 값이 있으면 그 값을 먼저 씁니다. 저장하기 전에 영향받는 시나리오를 보여 줍니다. 운영자는 모델 현황에서 다시 학습, 정식 탐지 전환, 전환 미루기를 누를 수 있습니다. 관리자는 학습에서 뺄 날짜를 정하거나 정한 날까지 재학습을 멈출 수 있습니다.</li>
+            </ul>
+            <div class="screenshot-gallery">
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/scenario_summary_burn.png" alt="서비스별 에러율 소진율을 짧은 창과 긴 창 두 선으로 보여 주는 시나리오 요약 화면" class="lightbox-img">
+                    <figcaption><strong>에러율 소진율</strong> 에러율이 허용치의 몇 배인지 짧은 창은 실선, 긴 창은 점선으로 그립니다. 가로 점선은 14.4배와 6배 기준입니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/scenario_summary_forecast.png" alt="서버 디스크 사용률과 예측 점선, 한도 도달 예상 시각을 보여 주는 시나리오 요약 화면" class="lightbox-img">
+                    <figcaption><strong>디스크 고갈 예측</strong> 지금 추세를 점선으로 잇고 한도에 닿을 시각을 알려 줍니다. 이 화면에서는 서버 한 대가 약 3일 뒤로 나왔습니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/scenario_editor.png" alt="신호, 탐지 방식, 민감도, 임계치를 고르는 시나리오 편집 화면" class="lightbox-img">
+                    <figcaption><strong>시나리오 편집</strong> 신호마다 탐지 방식과 민감도, 임계치를 고릅니다. 추가 확인에 넣은 지표는 알림이 발생했을 때 함께 볼 뿐 알림 조건에는 들어가지 않습니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/ml_template_summary.png" alt="서버 종합 이상 템플릿으로 새 시나리오를 만들 때 신호와 학습 일정이 채워진 화면" class="lightbox-img">
+                    <figcaption><strong>머신러닝 템플릿</strong> 템플릿을 고르면 함께 볼 신호 4개와 학습, 시범 탐지, 정식 탐지 일정이 채워집니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/ml_model_status.png" alt="시나리오별 모델의 학습, 시범 탐지, 정식 탐지 단계와 데이터가 끊긴 대상을 보여 주는 표" class="lightbox-img">
+                    <figcaption><strong>모델 현황</strong> 대상마다 학습, 시범 탐지, 정식 탐지 중 어느 단계인지 보여 줍니다. 데이터가 끊긴 대상과 다음 학습 시각도 여기서 봅니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/omnitrace/ml_settings.png" alt="민감도, 학습 기간, 재학습 주기, 시범 탐지 기간의 기본값을 정하는 머신러닝 설정 화면" class="lightbox-img">
+                    <figcaption><strong>머신러닝 설정</strong> 민감도, 학습 기간, 재학습 주기, 시범 탐지 기간의 기본값을 정합니다.</figcaption>
+                </figure>
+            </div>
+            </details>
+            <p class="image-caption">시험 환경에서 찍은 실제 제품 화면이고 데이터도 시험용입니다. 고객사와 서비스 이름은 바꿨습니다.</p>
+            <p>
+                AI 어시스턴트도 이 엔진의 판정을 읽어 답합니다. "지금 발생 중인 시나리오 알려줘"처럼 상태를 묻는 질문만 이 경로로 받고 "왜 떴어?"처럼 원인을 묻는 질문은 원인 분석으로 보냅니다. 상태와 대상, 시각은 코드가 엔진 값으로 모으고 모델은 문장만 씁니다. 엔진 값에 없는 숫자나 시각을 쓰거나 발생 중인 대상을 정상이라고 쓴 문장은 버리고 코드가 만든 문장을 냅니다. 시범 탐지 알림은 발생한 알림 수에 넣지 않고 따로 셉니다. 모델이 시범 탐지 안내를 빠뜨린 적이 있어 이 안내와 조회 기간은 코드가 답 끝에 붙입니다.
+            </p>
+            <figure class="image-block">
+                <img src="../assets/omnitrace/assistant_scenario_status.png" alt="지금 발생 중인 시나리오를 묻자 AI 어시스턴트가 시나리오, 등급, 발생 대상, 시작 시각을 표로 답한 화면" class="lightbox-img">
+                <figcaption class="image-caption">발생 중인 시나리오를 묻자 엔진의 판정을 읽어 문장과 표로 답한 화면입니다. 시험 환경이라 표에 "테스트"라는 시험용 시나리오도 보입니다. 고객사와 서비스 이름은 바꿨습니다.</figcaption>
+            </figure>
+        </div>
+    </section>
+
     <section class="project-content-section">
         <div class="container">
             <h2>지식 카드와 검색</h2>
@@ -352,7 +363,23 @@
         </div>
     </section>
 
-    <!-- Screens -->
+    <section class="project-content-section" id="evaluation">
+        <div class="container">
+            <h2>무엇을 어떻게 쟀나</h2>
+            <div class="table-wrap"><table>
+                <thead><tr><th>무엇을</th><th>결과</th><th>문항과 채점 방식</th></tr></thead>
+                <tbody>
+                    <tr><td>질문 분류</td><td>92.9%</td><td>따로 둔 70문항, 정답 경로와 비교. 문항을 늘린 뒤에는 78문항 중 74개</td></tr>
+                    <tr><td>지식 카드 검색</td><td>상위 3개 안 97.2%, 1위 86.1%</td><td>답할 카드가 있는 36문항, 정답 카드와 비교</td></tr>
+                    <tr><td>원인 후보</td><td>18건 중 4건 → 13건</td><td>공개 장애 데이터, 규칙으로만 채점. 고친 뒤 같은 데이터로 다시 측정</td></tr>
+                    <tr><td>대응 절차</td><td>없는 조치를 지어낸 답 0건</td><td>80문항, 승인된 절차 원문과 비교</td></tr>
+                    <tr><td>알림 평가 시간</td><td>6.2초 → 1.4초</td><td>느릴 때(p95) 한 번 도는 데 걸린 시간</td></tr>
+                </tbody>
+            </table></div>
+            <p>규칙으로 채점할 수 있는 것은 모두 규칙으로 채점하고 문맥처럼 규칙으로 정하기 어려운 것만 LLM에게 맡깁니다. LLM 채점기가 사람과 얼마나 같은 판단을 하는지는 사람이 단 정답이 아직 적어 말할 수 없습니다. 다음에 잴 것은 이 일치도와 답변에 걸리는 시간, 모델별 GPU 메모리입니다.</p>
+        </div>
+    </section>
+
     <section class="project-content-section">
         <div class="container">
             <h2>제품 화면</h2>
@@ -377,7 +404,6 @@
         </div>
     </section>
 
-    <!-- Others -->
     <section class="project-content-section">
         <div class="container">
             <h2>그 밖에 맡은 일</h2>
@@ -391,7 +417,6 @@
         </div>
     </section>
 
-    <!-- Limits -->
     <section class="project-content-section">
         <div class="container">
             <h2>남은 한계와 배운 점</h2>
@@ -404,7 +429,6 @@
         </div>
     </section>
 
-    <!-- Tech Stack -->
     <section class="project-content-section">
         <div class="container">
             <h2>기술 스택</h2>

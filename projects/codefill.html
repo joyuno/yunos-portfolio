@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CodeFill - AI 코딩 학습 플랫폼 | 장윤호</title>
+    <title>CodeFill: LangGraph 기반 코딩 학습 플랫폼 | 장윤호</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -14,8 +14,8 @@
         <div class="container nav-inner">
             <a href="../index.html" class="nav-logo">yunho<span>.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html#career">경력</a></li>
-                <li><a href="../index.html#projects">프로젝트</a></li>
+                <li><a href="../index.html#projects">대표 프로젝트</a></li>
+                <li><a href="../index.html#career">경력·프로젝트</a></li>
                 <li class="nav-optional"><a href="../index.html#skills">기술</a></li>
                 <li><a href="../index.html#contact">연락처</a></li>
                 <li class="nav-optional"><a href="https://joyuno.github.io" target="_blank" rel="noopener noreferrer">블로그</a></li>
@@ -23,578 +23,192 @@
         </div>
     </nav>
 
-    <!-- Project Hero -->
     <section class="project-hero">
         <div class="container">
-            <a href="../index.html#projects" class="back-link">
+            <a href="../index.html#career" class="back-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                프로젝트
+                경력과 다른 프로젝트
             </a>
-            <span class="hero-label">AI / Multi-Agent System / EdTech</span>
-            <h1>CodeFill - AI 기반 적응형 코딩 학습 플랫폼</h1>
-            <p class="subtitle">12개 LLM Agent가 협업하는 Multi-Agent 오케스트레이션 시스템. 4가지 문제 유형, RAG Hybrid Search, ELO + BKT 학습 분석, 농장 기반 게이미피케이션을 통합한 풀스택 AI 교육 서비스입니다.</p>
+            <span class="hero-label">3인 팀 · 코딩 학습 플랫폼</span>
+            <h1>CodeFill: 대화로 문제를 찾고 힌트를 받는 코딩 학습 플랫폼</h1>
+            <p class="subtitle">"쉬운 DP 문제 줘"라고 말하면 맞는 문제를 찾아 빈칸, 퍼즐, 대화형으로 바꿔 주고 풀이를 도와줍니다. 저는 의도 분류와 LangGraph 오케스트레이션, RAG 검색, 문제 생성과 검증, 힌트를 맡았습니다.</p>
             <div class="project-badges">
-                <span class="badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                    2025
-                </span>
-                <span class="badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                    3인 팀 · AI 에이전트와 RAG 담당
-                </span>
-                <span class="badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                    5,000+ Problems
-                </span>
-                <span class="badge">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-                    12 LLM Agents
-                </span>
+                <span class="badge">2025</span>
+                <span class="badge">3인 팀</span>
+                <span class="badge">AI 에이전트 · RAG · 백엔드 담당</span>
+                <span class="badge">문제 5,000개 이상</span>
             </div>
         </div>
     </section>
 
-    <!-- UI Screenshots -->
     <section class="project-content-section">
         <div class="container">
-            <h2>Service UI</h2>
+            <h2>어떤 문제를 풀었나</h2>
+            <p>코딩 학습 사이트는 대개 문제를 주고 정답 여부를 알려 줍니다. 막힌 사람에게는 정답보다 다음 한 걸음이 필요하고 처음부터 전부 짜는 문제는 초보자에게 부담스럽습니다.</p>
+            <p>CodeFill은 같은 문제를 빈칸 채우기, 코드 블록 퍼즐, 1대1 대화형, 직접 구현 네 가지로 바꿔 줍니다. 힌트는 정답 대신 스스로 생각하게 하는 질문으로 줍니다.</p>
             <div class="screenshot-gallery">
                 <figure class="screenshot-item">
-                    <img src="../assets/codefill/dashboard.png" alt="CodeFill 대시보드" class="lightbox-img">
-                    <figcaption>메인 대시보드 - 학습 현황, ELO 레이팅, 연속 학습일, 잔디 그래프</figcaption>
+                    <img src="../assets/codefill/chat-blank.png" alt="빈칸 채우기 문제와 AI 튜터 채팅이 나란히 있는 화면" class="lightbox-img">
+                    <figcaption><strong>빈칸 채우기</strong> 핵심 코드만 비워 두고 옆 채팅에서 묻습니다.</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/codefill/chat-blank.png" alt="빈칸 채우기 문제" class="lightbox-img">
-                    <figcaption>빈칸 채우기 - 핵심 코드 부분을 빈칸으로 제시, AI 튜터 채팅</figcaption>
+                    <img src="../assets/codefill/chat-puzzle.png" alt="뒤섞인 코드 블록을 순서대로 맞추는 퍼즐 화면" class="lightbox-img">
+                    <figcaption><strong>퍼즐</strong> 코드 블록의 순서와 들여쓰기를 맞춥니다.</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/codefill/chat-puzzle.png" alt="퍼즐 문제" class="lightbox-img">
-                    <figcaption>퍼즐 (Parsons Problem) - 뒤섞인 코드 블록 정렬, 들여쓰기 조절</figcaption>
+                    <img src="../assets/codefill/chat-guided.png" alt="AI 튜터와 단계별로 대화하며 푸는 화면" class="lightbox-img">
+                    <figcaption><strong>1대1 대화형</strong> 단계마다 질문에 답하며 풉니다.</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/codefill/chat-guided.png" alt="1대1 대화형" class="lightbox-img">
-                    <figcaption>1대1 대화형 - AI 튜터와 단계별 대화로 문제 해결</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/farm.png" alt="농장 시스템" class="lightbox-img">
-                    <figcaption>농장 시스템 - 문제 풀이로 획득한 씨앗으로 농장 꾸미기</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/힌트사용및테스트 실행.png" alt="힌트 및 테스트" class="lightbox-img">
-                    <figcaption>힌트 시스템 - 유형별 사용자 풀이 기반 힌트 + 실시간 코드 실행 테스트</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/피드백에이전트.png" alt="AI 피드백" class="lightbox-img">
-                    <figcaption>AI 피드백 - 풀이 완료 후 상세 분석 및 개선점 제안</figcaption>
+                    <img src="../assets/codefill/힌트사용및테스트 실행.png" alt="힌트를 받고 테스트케이스를 실행한 화면" class="lightbox-img">
+                    <figcaption><strong>힌트와 실행</strong> 지금까지 쓴 답을 보고 힌트를 주고 코드를 실제로 실행합니다.</figcaption>
                 </figure>
             </div>
         </div>
     </section>
 
-    <!-- Analysis Screenshots -->
     <section class="project-content-section">
         <div class="container">
-            <h2>AI Coach 약점 분석</h2>
-            <p>ELO 레이팅과 BKT(Bayesian Knowledge Tracing)를 결합하여 26개 토픽별 숙련도를 추적하고 AI Coach가 맞춤형 학습 경로를 제안합니다.</p>
-            <div class="screenshot-gallery">
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/약점분석1.png" alt="학습 분석 개요" class="lightbox-img">
-                    <figcaption>Developer Stats - Overall Score, 레벨, 정확도, 연속 학습일</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/약점분석2.png" alt="ELO 성장 그래프" class="lightbox-img">
-                    <figcaption>ELO 성장 추이 - 토픽별 실력 변화 그래프</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/약점분석3.png" alt="토픽별 숙련도" class="lightbox-img">
-                    <figcaption>토픽별 숙련도 - BKT 기반 26개 토픽 마스터리 시각화</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/약점분석4.png" alt="AI Coach 분석" class="lightbox-img">
-                    <figcaption>AI Coach 인사이트 - 강점/약점 분석 및 맞춤 학습 경로 제안</figcaption>
-                </figure>
-                <figure class="screenshot-item">
-                    <img src="../assets/codefill/약점분석5.png" alt="틀린 문제" class="lightbox-img">
-                    <figcaption>틀린 문제 복습 - 오답 문제 목록 및 재도전</figcaption>
-                </figure>
-            </div>
+            <h2>맡은 범위</h2>
+            <div class="table-wrap"><table>
+                <thead><tr><th>영역</th><th>직접 한 일</th><th>팀원이 한 일</th></tr></thead>
+                <tbody>
+                    <tr><td>AI</td><td>의도 분류, LangGraph 그래프 4개, 문제 생성과 유형 변환, 힌트</td><td>학습 분석 리포트(AI Coach)</td></tr>
+                    <tr><td>검색</td><td>문제 임베딩, 조건 검색, 조건 완화</td><td>-</td></tr>
+                    <tr><td>백엔드</td><td>채팅·문제 풀이 API(FastAPI)</td><td>로그인, 관리자, 농장·미션·뱃지</td></tr>
+                    <tr><td>운영</td><td>-</td><td>AWS 배포, CI/CD</td></tr>
+                </tbody>
+            </table></div>
+            <p class="image-caption">화면은 함께 만들었습니다.</p>
         </div>
     </section>
 
-    <!-- Overview -->
     <section class="project-content-section">
         <div class="container">
-            <h2>Overview</h2>
-            <p>
-                <strong>CodeFill</strong>은 12개의 전문화된 LLM Agent가 협업하여
-                사용자 맞춤형 코딩 학습을 돕는 AI 교육 플랫폼입니다.
-                Baekjoon, TACO, Programmers 등에서 모은 <strong>5,000개 이상의 문제</strong>와
-                4가지 문제 유형(빈칸/퍼즐/대화형/직접구현), RAG 문제 검색,
-                ELO + BKT 학습 분석, 농장 게이미피케이션을 통합했습니다.
-            </p>
-
-            <div class="info-box">
-                <h4>Project Motivation</h4>
-                <p>기존 코딩 학습 플랫폼은 "문제 제공 → 정답 확인"의 단순한 흐름에 그칩니다. CodeFill은 <strong>소크라테스식 교수법</strong>을 적용해 학습자가 스스로 답을 찾아가도록 유도합니다. 다양한 학습 시나리오에는 <strong>Multi-Agent 협업</strong>으로 대응하고 <strong>게이미피케이션</strong>으로 학습 동기도 유지합니다.</p>
-            </div>
-
-            <h3>Core Features</h3>
-            <div class="architecture-list">
-                <div class="arch-item">
-                    <div class="arch-number">1</div>
-                    <div class="arch-content">
-                        <h4>4가지 문제 유형 + AI 튜터링</h4>
-                        <p><strong>빈칸 채우기</strong>(핵심 코드 완성), <strong>퍼즐</strong>(코드 블록 정렬), <strong>1대1 대화형</strong>(AI 튜터와 단계별 학습), <strong>직접 구현</strong>(처음부터 코딩). 유형마다 전문 Agent가 힌트와 피드백을 제공합니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">2</div>
-                    <div class="arch-content">
-                        <h4>Multi-Agent Orchestration (12 Agents)</h4>
-                        <p>Intent 분류, 문제 생성(CodeGen), 유형별 변환(Blank/Puzzle/Guided), 사용자 풀이 기반 힌트, 코드 검증, 피드백 분석 등 전문화된 Agent들이 협업합니다. 대부분은 Gemini 3 Flash로, 새 문제 생성은 Gemini 3 Pro로 돌립니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">3</div>
-                    <div class="arch-content">
-                        <h4>RAG Hybrid Search + CodeGen Fallback</h4>
-                        <p>pgvector 기반 Vector Search + 메타데이터 필터링의 Hybrid Search. 유사도가 0.30 미만이면 Gemini 3 Pro가 참고 문제를 분석해 새 문제를 즉시 생성합니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">4</div>
-                    <div class="arch-content">
-                        <h4>ELO + BKT 학습 분석</h4>
-                        <p>문제 풀이 성능 기반 <strong>ELO 레이팅</strong>(600~1600)과 <strong>Bayesian Knowledge Tracing</strong>으로 스킬별 숙달도를 추적합니다. 약점을 분석해 그에 맞는 문제를 추천합니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">5</div>
-                    <div class="arch-content">
-                        <h4>농장 기반 게이미피케이션</h4>
-                        <p>문제 풀이로 씨앗/골드 획득 → 농장 아이템 구매 및 배치. 30+ 뱃지, 일일 미션, 주간 챌린지, 레벨 시스템, 친구 랭킹으로 학습 동기를 줍니다.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- LangGraph Pipeline -->
-    <section class="project-content-section">
-        <div class="container">
-            <h2>LangGraph Orchestrator Pipeline</h2>
-            <p>
-                사용자 메시지는 <strong>Intent Tool</strong>에서 category와 action을 분류한 후
-                <strong>InfoCollectionGraph</strong>(정보 수집), <strong>DiscoveryGraph</strong>(문제 탐색),
-                <strong>SolvingGraph</strong>(문제 풀이) 중 적절한 파이프라인으로 라우팅됩니다.
-            </p>
-            <div class="image-block">
-                <img src="../assets/codefill/1.png" alt="LangGraph Orchestrator Pipeline" style="width:100%; border-radius:8px;">
-                <div class="image-caption">
-                    <strong>Figure 1.</strong> Orchestrator 전체 파이프라인 - Intent Classification → LangGraph Pipelines (InfoCollection / Discovery / Solving) → AI Response + Actions
-                </div>
-            </div>
-
-            <div class="table-wrap">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Pipeline</th>
-                            <th>Trigger</th>
-                            <th>Description</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>INFO_COLLECTION</strong></td>
-                            <td>topic / difficulty / language 미수집</td>
-                            <td>문제 탐색에 필요한 사용자 선호 정보 수집</td>
-                        </tr>
-                        <tr>
-                            <td><strong>DISCOVERY</strong></td>
-                            <td>정보 수집 완료 (complete)</td>
-                            <td>RAG + CodeGen을 통한 문제 탐색 및 생성</td>
-                        </tr>
-                        <tr>
-                            <td><strong>SOLVING</strong></td>
-                            <td>문제 선택됨 (selected)</td>
-                            <td>Hint / Review / Check 등 풀이 지원</td>
-                        </tr>
-                        <tr>
-                            <td><strong>GENERAL</strong></td>
-                            <td>일반 대화</td>
-                            <td>인사, 감사, 일반 질문 등 직접 응답</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- System Architecture -->
-    <section class="project-content-section">
-        <div class="container">
-            <h2>시스템 구조</h2>
-            <p>
-                사용자 요청은 의도 분류를 거쳐 알맞은 에이전트로 라우팅됩니다. 각 에이전트는 자기 역할만 처리하면서 대화 상태를 공유합니다.
-                화면부터 외부 서비스까지 계층별로 나누면 다음과 같습니다.
-            </p>
-            <div class="layers">
-                <div class="layer"><div class="layer-name">프론트엔드</div>
-                    <ul class="layer-nodes"><li>Next.js 14 · React 18<small>TypeScript · Tailwind CSS</small></li><li>Monaco Editor<small>코드 편집기</small></li><li>Phaser.js<small>농장 게임 화면</small></li></ul></div>
-                <div class="layer"><div class="layer-name">백엔드</div>
-                    <ul class="layer-nodes"><li class="mine">FastAPI<small>라우터 20개 · WebSocket</small></li><li>서비스 35개 이상<small>RAG · 게이미피케이션 · 분석</small></li></ul></div>
-                <div class="layer"><div class="layer-name">AI · LLM</div>
-                    <ul class="layer-nodes"><li class="mine">LangGraph 오케스트레이터<small>정보 수집 · 문제 탐색 · 풀이 지원 그래프</small></li><li class="mine">LLM 에이전트 12개<small>문제 생성 · 변환 · 힌트 · 피드백</small></li><li class="mine">의도 분류기<small>임베딩 + LLM 하이브리드</small></li></ul></div>
-                <div class="layer"><div class="layer-name">데이터</div>
-                    <ul class="layer-nodes"><li>Supabase PostgreSQL</li><li class="mine">pgvector<small>문제 임베딩 검색</small></li><li>PG 캐시<small>TTL 기반</small></li></ul></div>
-                <div class="layer"><div class="layer-name">외부 서비스</div>
-                    <ul class="layer-nodes"><li>LLM API<small>Gemini 3 Flash · Pro</small></li><li>Judge0<small>코드 실행 샌드박스</small></li><li class="mine">LangSmith<small>LLM 호출 모니터링</small></li><li>Azure Translator</li></ul></div>
-                <p class="layers-note"><i></i>표시가 있는 칸이 직접 맡은 부분입니다. 농장·뱃지·미션, AI Coach 분석 리포트, AWS 배포와 CI/CD는 팀원이 맡았고 화면은 함께 만들었습니다.</p>
-            </div>
-
-            <h3>에이전트 파이프라인</h3>
-            <p>의도 분류 다음부터 한 문제를 풀고 피드백을 받기까지 다섯 단계를 거칩니다.</p>
+            <h2>구조</h2>
+            <p>사용자의 말은 먼저 의도 분류 도구가 읽습니다. 그 결과에 따라 알맞은 그래프로 보냅니다.</p>
             <ol class="flow">
-                <li><b>탐색</b><span>RAG로 맞는 문제를 찾고, 없으면 새 문제 생성</span></li>
-                <li><b>변환</b><span>빈칸 · 퍼즐 · 대화형 중 고른 유형으로 변환</span></li>
-                <li><b>풀이 지원</b><span>사용자 풀이를 보고 단계별 힌트와 질문 응답</span></li>
-                <li><b>검증</b><span>Judge0로 제출 코드를 테스트케이스에 실행</span></li>
-                <li><b>피드백</b><span>종합 피드백, ELO · XP 계산, 다음 문제 추천</span></li>
+                <li><b>의도 분류</b><span>한 번에 의도를 최대 3개까지 구분</span></li>
+                <li><b>정보 수집</b><span>주제, 난이도, 언어 중 빠진 것을 질문</span></li>
+                <li><b>문제 탐색</b><span>조건 검색, 완화, 새 문제 생성</span></li>
+                <li><b>풀이 지원</b><span>힌트, 검토, 채점</span></li>
             </ol>
-
-            <h3>에이전트별 역할</h3>
-            <div class="table-wrap">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Agent</th>
-                            <th>Model</th>
-                            <th>Role</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>CodeGen Agent</strong></td>
-                            <td>Gemini 3 Pro</td>
-                            <td>RAG 실패 시 참고 문제 분석 후 새 문제 생성</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Blank Problem Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>원본 코드에서 핵심 부분만 빈칸으로 변환 (구조 유지)</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Puzzle Problem Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>코드를 논리적 블록(5-12개)으로 분해, 들여쓰기 레벨 계산</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Guided Problem Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>개념 설명 → 변수 가이드 → 스타터 코드 생성</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Guided Tutor Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>1대1 대화형 튜터링, Checkpoint 기반 진행상황 추적</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Hint Agents (x3)</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>유형별(빈칸/퍼즐/대화형) 사용자 풀이 기반 맞춤 힌트 생성</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Chat Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>문제 풀이 중 일반 채팅 및 질문 응답</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Free Chat Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>자유로운 대화, 알고리즘 개념 질문 응답</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Feedback Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>풀이 완료 후 5단계 등급 피드백: Perfect/Excellent/Good/Keep Going/Learning</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Analysis Agent</strong></td>
-                            <td>Gemini 3 Flash</td>
-                            <td>학습 데이터 분석, ELO/BKT 계산, 약점 분석 리포트</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <h3>백엔드 서비스 묶음</h3>
-            <div class="table-wrap">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Service Category</th>
-                            <th>Services</th>
-                            <th>Description</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td><strong>Core</strong></td>
-                            <td>RAG, Embedding, CodeValidator, PuzzleValidator</td>
-                            <td>문제 검색, 임베딩 생성, 코드/퍼즐 검증</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Gamification</strong></td>
-                            <td>Badge, Farm, Mission, SeedReward</td>
-                            <td>뱃지 부여, 농장 관리, 미션/챌린지, 보상</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Analysis</strong></td>
-                            <td>Feedback, MetricsCalculator, StatsCache, BKT</td>
-                            <td>ELO 계산, BKT 숙달도, 통계 캐싱</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Personalization</strong></td>
-                            <td>CollaborativeFiltering, Personalization</td>
-                            <td>유사 사용자 추천, 개인화 학습 경로</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Session</strong></td>
-                            <td>SessionTracker, ChatSession, UserHistory</td>
-                            <td>학습 세션 추적, 채팅 세션, 풀이 이력</td>
-                        </tr>
-                        <tr>
-                            <td><strong>External</strong></td>
-                            <td>OpenRouter, Judge0, Translator, LangSmith</td>
-                            <td>LLM 라우팅, 코드 실행, 번역, 모니터링</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
+            <figure class="image-block">
+                <img src="../assets/codefill/1.png" alt="의도 분류 뒤 정보 수집, 문제 탐색, 풀이 지원 그래프로 나뉘는 오케스트레이터 구조">
+                <figcaption class="image-caption">의도 분류와 세 그래프의 연결입니다. 1대1 대화형 튜터는 별도 그래프로 돕니다.</figcaption>
+            </figure>
         </div>
     </section>
 
-    <!-- Implementation Details -->
     <section class="project-content-section">
         <div class="container">
-            <h2>구현 내용</h2>
-
-            <h3>1. LangGraph 파이프라인 오케스트레이터</h3>
-            <p>
-                사용자 입력은 Intent Tool에서 category와 action을 분류한 후
-                InfoCollectionGraph(정보 수집), DiscoveryGraph(문제 탐색), SolvingGraph(풀이 지원) 중
-                적절한 파이프라인으로 라우팅됩니다.
-            </p>
-
-            <h3>2. 문제 유형 변환 시스템</h3>
-            <p>
-                원본 문제(솔루션 포함)를 사용자가 선택한 유형으로 변환합니다.
-                각 Agent는 원본 코드의 구조를 유지한 채 학습용 형태로 바꿉니다.
-            </p>
-
-            <h3>3. 유형별 사용자 풀이 기반 힌트 시스템</h3>
-            <p>
-                소크라테스식 질문으로 학습자가 스스로 문제를 해결하도록 유도합니다.
-                사용자의 현재 풀이 상태(빈칸 답안, 블록 배치, 코드 진행상황)를 분석하여
-                유형별 전문 Hint Agent가 맞춤형 힌트를 제공합니다.
-            </p>
-
-            <h3>4. AI Coach 약점 분석 시스템</h3>
-            <p><strong>ELO 레이팅</strong>으로 전체 실력을 수치화하고 <strong>Bayesian Knowledge Tracing</strong>으로 26개 토픽별 숙달도를 추적합니다. AI Coach가 강점/약점을 분석해 그에 맞는 학습 경로와 개선 액션을 제안합니다.</p>
-
-            <h3>5. 게이미피케이션 시스템</h3>
-            <p>
-                문제 풀이로 씨앗/골드를 획득해 농장을 꾸밉니다. 뱃지와 미션으로 학습 동기를 유지합니다.
-            </p>
+            <h2>왜 에이전트 하나로 만들지 않았나</h2>
+            <p>"문제 찾기"와 "풀이 돕기"는 필요한 정보도 하면 안 되는 일도 다릅니다. 문제를 찾을 때는 조건을 물어야 하고 풀이를 도울 때는 정답을 말하면 안 됩니다. 프롬프트 하나에 모두 넣으면 규칙이 서로 부딪힙니다.</p>
+            <div class="table-wrap"><table>
+                <thead><tr><th>나눈 기준</th><th>판단</th></tr></thead>
+                <tbody>
+                    <tr><td>의도 분류는 분류만 한다</td><td>답변까지 맡기면 분류가 틀렸는지 답변이 틀렸는지 구분할 수 없습니다.</td></tr>
+                    <tr><td>그래프는 자기 일에 필요한 정보만 받는다</td><td>검색 그래프는 주제와 난이도를, 풀이 그래프는 문제와 사용자의 답을 받습니다.</td></tr>
+                    <tr><td>만드는 쪽과 검사하는 쪽을 나눈다</td><td>생성한 코드는 LLM이 아니라 실제 실행으로 검사합니다.</td></tr>
+                    <tr><td>나누는 것이 항상 좋지는 않다</td><td>처음에는 의도 분류도 별도 그래프였습니다. 네 단계를 거치던 흐름을 분류 도구 한 번으로 줄였습니다.</td></tr>
+                </tbody>
+            </table></div>
         </div>
     </section>
 
-    <!-- Tech Stack -->
-    <section class="project-content-section">
+    <section class="project-content-section" id="case-search">
         <div class="container">
-            <h2>Tech Stack</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>AI / LLM</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">OpenRouter</span>
-                        <span class="skill-tag">Gemini 3 Pro</span>
-                        <span class="skill-tag">Gemini 3 Flash</span>
-                        <span class="skill-tag">text-embedding-3-small</span>
-                        <span class="skill-tag">LangSmith</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Backend</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">FastAPI</span>
-                        <span class="skill-tag">Pydantic</span>
-                        <span class="skill-tag">Judge0 Sandbox</span>
-                        <span class="skill-tag">WebSocket</span>
-                        <span class="skill-tag">Azure Translator</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Database</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Supabase</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">pgvector</span>
-                        <span class="skill-tag">Row Level Security</span>
-                        <span class="skill-tag">Edge Functions</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Next.js 14</span>
-                        <span class="skill-tag">React 18</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                        <span class="skill-tag">Framer Motion</span>
-                        <span class="skill-tag">Monaco Editor</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>DevOps / Analytics</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Vercel</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">GA4</span>
-                        <span class="skill-tag">Microsoft Clarity</span>
-                        <span class="skill-tag">GitHub Actions</span>
-                    </div>
-                </div>
-            </div>
-
-            <h3>Project Metrics</h3>
-            <div class="table-wrap">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Metric</th>
-                            <th>Value</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Total Problems</td>
-                            <td><strong>5,000+</strong> (Baekjoon, TACO, Programmers)</td>
-                        </tr>
-                        <tr>
-                            <td>LLM Agents</td>
-                            <td><strong>12</strong> (CodeGen, Blank, Puzzle, Guided, Hint×3, Chat, Feedback, Analysis...)</td>
-                        </tr>
-                        <tr>
-                            <td>Backend Services</td>
-                            <td><strong>35+</strong> (RAG, Gamification, Analysis, Session...)</td>
-                        </tr>
-                        <tr>
-                            <td>API Routers</td>
-                            <td><strong>20</strong> (Practice, Problems, Analysis, Farm, Ranking...)</td>
-                        </tr>
-                        <tr>
-                            <td>Intent Types</td>
-                            <td><strong>30</strong> (검색/추천 8, 풀이 5, 진행 3, 학습 3, 대화 6, 시스템 3...)</td>
-                        </tr>
-                        <tr>
-                            <td>Problem Types</td>
-                            <td><strong>4</strong> (Blank, Puzzle, Guided, Implementation)</td>
-                        </tr>
-                        <tr>
-                            <td>Badge Types</td>
-                            <td><strong>30+</strong> (도전, 연속, 정확도, 스킬별...)</td>
-                        </tr>
-                        <tr>
-                            <td>Embedding Dimensions</td>
-                            <td><strong>1536</strong> (text-embedding-3-small)</td>
-                        </tr>
-                        <tr>
-                            <td>ELO Range</td>
-                            <td><strong>600 ~ 1600</strong></td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-    </section>
-
-    <!-- Key Learnings -->
-    <section class="project-content-section">
-        <div class="container">
-            <h2>Key Learnings & Challenges</h2>
-
-            <h3>Technical Achievements</h3>
-            <ul>
-                <li><strong>LangGraph Multi-Agent Orchestration</strong>: Intent Tool 기반으로 category/action을 분류한 뒤 InfoCollection/Discovery/Solving 파이프라인으로 라우팅합니다. 12개 전문 Agent가 협업해 문제 탐색부터 풀이 지원까지 처리합니다.</li>
-                <li><strong>RAG + CodeGen Hybrid</strong>: pgvector 기반 Hybrid Search(Vector + Metadata) + CodeGen Fallback으로 관련 문제를 제공합니다. 5,000+ 문제 DB에서 유사도가 0.30 미만이면 새 문제를 자동 생성합니다.</li>
-                <li><strong>유형별 코드 변환</strong>: 원본 코드 구조를 유지하며 빈칸/퍼즐/대화형으로 자동 변환합니다. 사용자 풀이에 맞춘 힌트 시스템으로 소크라테스식 학습을 유도합니다.</li>
-                <li><strong>게이미피케이션 통합</strong>: Phaser.js 기반 농장 시스템, 30+ 뱃지, 일일/주간 미션, 친구 랭킹. 어려운 문제를 풀수록 희귀한 씨앗이 나올 확률이 높아집니다.</li>
-                <li><strong>ELO + BKT 분석</strong>: ELO 레이팅(600~1600, K-Factor 동적 조정) + Bayesian Knowledge Tracing(P_T=0.1, P_G=0.2, P_S=0.1)으로 스킬별 숙달도를 추적하고 개인화 추천을 제공합니다.</li>
+            <h2>사례 1. 맞는 문제가 없을 때 빈손으로 돌려보내지 않기</h2>
+            <p>조건을 다 맞추면 결과가 0건인 경우가 있습니다. 바로 새 문제를 만들면 느리고 그냥 없다고 하면 대화가 끊깁니다.</p>
+            <ol class="flow">
+                <li><b>원래 조건</b><span>주제 · 난이도 · 언어</span></li>
+                <li><b>난이도 제외</b><span>주제와 언어는 유지</span></li>
+                <li><b>언어 제외</b><span>Python이 아닐 때만</span></li>
+                <li><b>주제 확장</b><span>관련 주제로 넓힘</span></li>
+                <li><b>새 문제 생성</b><span>그래도 없으면 생성</span></li>
+            </ol>
+            <ul class="feature-list">
+                <li><strong>조건을 풀면 사용자에게 알립니다</strong>"쉬운 문제가 없어 난이도를 넓혔다"처럼 무엇이 달라졌는지 함께 말합니다.</li>
+                <li><strong>조건을 먼저 거르고 비슷한 순서로 줄 세웁니다</strong>처음에는 비슷한 문제를 먼저 뽑고 난이도를 걸렀습니다. 그래서 "쉬운 DP"를 찾는데 중간 난이도가 나왔습니다. 순서를 뒤집어 고쳤습니다. 한국어 주제 이름을 영어 태그와 이어 주는 표를 만들었습니다.</li>
+                <li><strong>새 문제는 실행해 보고 저장합니다</strong>LLM은 정답 코드와 입력만 만들고 출력은 코드를 Judge0에서 실제로 실행한 결과를 씁니다. LLM이 짐작한 출력은 코드와 맞지 않을 수 있기 때문입니다. 유효한 결과가 모자라면 다시 만들고 끝내 통과하지 못하면 실패로 돌려줍니다.</li>
             </ul>
-
-            <h3>Challenges & Solutions</h3>
-            <div class="architecture-list">
-                <div class="arch-item">
-                    <div class="arch-number">!</div>
-                    <div class="arch-content">
-                        <h4>Challenge: 코드 구조 유지하며 빈칸 변환</h4>
-                        <p><strong>Solution:</strong> 프롬프트에서 변수명과 매직 넘버는 빈칸으로 만들지 못하게 했습니다. 정답은 있는데 코드에 빈칸 표시가 없으면 무엇이 빠졌는지 알려 주고 최대 세 번까지 다시 만듭니다. 저장된 문제를 꺼낼 때도 빈칸이 없으면 쓰지 않습니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">!</div>
-                    <div class="arch-content">
-                        <h4>Challenge: 퍼즐 들여쓰기 정확도</h4>
-                        <p><strong>Solution:</strong> 백엔드에서 블록별 indentation 레벨을 정확히 계산해 저장합니다. 프론트엔드는 저장된 값을 신뢰해 동적 계산을 최소화합니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">!</div>
-                    <div class="arch-content">
-                        <h4>Challenge: LLM 응답 일관성</h4>
-                        <p><strong>Solution:</strong> 응답을 JSON 형식으로 받고 Pydantic 모델로 형식을 검사합니다. 문제 변환은 형식이 틀리면 다시 요청합니다. 품질은 LangSmith로 모니터링합니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">!</div>
-                    <div class="arch-content">
-                        <h4>Challenge: "쉬운 DP 문제"에 중간 난이도가 섞이던 검색</h4>
-                        <p><strong>Solution:</strong> 비슷한 문제를 먼저 뽑고 조건으로 거르니 조건에 맞는 문제가 이미 빠져 있었습니다. 순서를 뒤집어 난이도와 주제로 먼저 거르고 그 안에서 유사도로 순위를 매겼습니다. 한국어 주제명은 영어 태그와 이어지지 않아 매핑 표를 만들었습니다. Programmers 문제는 별도 임베딩 테이블로 나눴습니다.</p>
-                    </div>
-                </div>
-                <div class="arch-item">
-                    <div class="arch-number">!</div>
-                    <div class="arch-content">
-                        <h4>Challenge: 실시간 코드 실행 보안</h4>
-                        <p><strong>Solution:</strong> Judge0 Sandbox 격리 환경. CPU 시간(5초)과 메모리(128MB)를 제한해 무한 루프나 과도한 메모리 사용이 서비스로 번지지 않게 합니다.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="info-box">
-                <h4>Technical Highlights</h4>
-                <p><strong>Embedding Caching</strong>: 서버 시작 시 30개 Intent 임베딩 사전 생성, O(1) 조회 성능<br> <strong>PostgreSQL Cache</strong>: Redis 대신 Supabase PostgreSQL 기반 TTL 캐싱 (추천 5분, 선호도 10분)<br> <strong>Agentic RAG</strong>: 메타데이터 검색 우선, 필요시 시맨틱 검색 + 조건 완화 재시도<br> <strong>Edge Case Logging</strong>: EC-D01(의도 파악 실패), EC-D03(선택 범위 초과) 등 코드로 분류해 디버깅<br> <strong>Dynamic Response</strong>: 응답 노드마다 LLM이 응답 생성</p>
-            </div>
         </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta-section">
+    <section class="project-content-section" id="case-state">
         <div class="container">
-            <h2>View Project</h2>
-            <div class="cta-buttons">
-                <a href="../index.html#projects" class="btn btn-secondary">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                    Back to Projects
-                </a>
+            <h2>사례 2. 풀이 중에 한 말을 문제 선택으로 알아듣던 오류</h2>
+            <p>퍼즐을 풀던 사용자가 "두 번째 블록이 헷갈려"라고 하면 검색 결과의 두 번째 문제를 고른 것으로 처리했습니다. 분류기는 사용자가 지금 문제를 풀고 있다는 사실을 몰랐고 "두 번째" 같은 말을 문제 번호로 읽는 규칙이 먼저 적용됐습니다.</p>
+            <p>분류기에 풀이 상태를 넘기고 풀이 중에는 그 규칙을 건너뛰게 했습니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="case-name">
+        <div class="container">
+            <h2>사례 3. 규칙을 더하다가 지우고 원인을 찾은 문제 이름 인식</h2>
+            <p>검색 결과에 나온 문제 이름을 그대로 입력하면 선택으로 알아듣지 못하고 다시 검색했습니다. 처음에는 키워드 규칙을 더했다가 바로 지웠습니다.</p>
+            <p>다시 보니 분류하는 LLM에게 검색 결과의 문제 이름을 넘기지 않고 있었습니다. 목록에 없는 정보를 알아맞힐 수는 없습니다. 이름과 제목을 함께 넘기자 규칙 없이 해결됐습니다. 규칙을 더하기 전에 모델이 필요한 정보를 받고 있는지부터 봐야 했습니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="container">
+            <h2>그 밖에 해결한 문제</h2>
+            <details class="more">
+                <summary>빈칸 변환, 응답 잘림, 코드 실행 제한</summary>
+            <ul class="feature-list">
+                <li><strong>빈칸이 없는 빈칸 문제</strong>변환 결과에 정답은 있는데 빈칸 표시가 빠지는 일이 있었습니다. 무엇이 빠졌는지 알려 주고 최대 세 번까지 다시 만듭니다. 변수명과 매직 넘버는 빈칸으로 만들지 못하게 했습니다.</li>
+                <li><strong>긴 문제가 중간에 잘리던 응답</strong>모델이 길이 한도에 걸려 멈췄을 때 경고를 남기게 한 뒤 원인을 확인하고 문제 유형별로 한도를 다시 정했습니다.</li>
+                <li><strong>퍼즐 들여쓰기</strong>블록마다 들여쓰기 단계를 백엔드에서 계산해 저장하고 화면은 그 값을 씁니다.</li>
+                <li><strong>무한 루프</strong>제출한 코드는 Judge0 격리 환경에서 CPU 5초, 메모리 128MB 안에서만 돕니다.</li>
+            </ul>
+            </details>
+            <details class="more">
+                <summary>팀이 함께 만든 화면</summary>
+            <div class="screenshot-gallery">
+                <figure class="screenshot-item">
+                    <img src="../assets/codefill/dashboard.png" alt="학습 현황과 연속 학습일을 보여 주는 대시보드" class="lightbox-img">
+                    <figcaption><strong>대시보드</strong> 학습 현황과 연속 학습일</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/codefill/farm.png" alt="문제 풀이로 얻은 씨앗으로 꾸미는 농장 화면" class="lightbox-img">
+                    <figcaption><strong>농장</strong> 문제를 풀어 얻은 씨앗으로 꾸밉니다. 팀원이 만들었습니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/codefill/약점분석3.png" alt="토픽별 숙련도를 보여 주는 화면" class="lightbox-img">
+                    <figcaption><strong>토픽별 숙련도</strong> 26개 토픽의 숙달도. 팀원이 만들었습니다.</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/codefill/피드백에이전트.png" alt="풀이가 끝난 뒤 AI 피드백 화면" class="lightbox-img">
+                    <figcaption><strong>풀이 피드백</strong> 풀이를 마친 뒤 개선할 점을 알려 줍니다.</figcaption>
+                </figure>
+            </div>
+            </details>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="container">
+            <h2>한계와 배운 점</h2>
+            <ul class="feature-list">
+                <li><strong>정확도를 숫자로 남기지 못했습니다</strong>의도 분류와 힌트를 채점할 문항은 만들었지만 결과를 꾸준히 기록하지 않았습니다. 그래서 위 사례는 고치기 전후의 비율을 말할 수 없습니다. 이후 OmniTrace에서는 <a href="omnitrace.html#case-grader">평가부터 만들었습니다</a>.</li>
+                <li><strong>생성한 문제의 지문까지 검증하지는 못합니다</strong>코드가 실행되고 출력이 코드와 일치하는지는 확인합니다. 하지만 정답 코드가 지문의 요구를 맞게 푸는지는 확인하지 못합니다. 문제를 푸는 모델을 하나 더 두고 두 코드의 결과를 비교하는 방법을 써 보고 싶습니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="container">
+            <h2>기술 스택</h2>
+            <div class="tech-stack-grid">
+                <div class="tech-group"><h4>AI</h4><p>LangGraph · Gemini 3 Flash · Gemini 3 Pro · text-embedding-3-small</p></div>
+                <div class="tech-group"><h4>백엔드</h4><p>Python · FastAPI · Pydantic · Judge0</p></div>
+                <div class="tech-group"><h4>데이터</h4><p>Supabase PostgreSQL · pgvector</p></div>
+                <div class="tech-group"><h4>프론트엔드</h4><p>Next.js · TypeScript · Tailwind CSS</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <p>&copy; 2026 장윤호</p>

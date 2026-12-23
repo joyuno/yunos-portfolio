@@ -31,3 +31,6 @@ document.querySelectorAll('.screenshot-item img, .school-project-images img, .li
         document.addEventListener('keydown', onKey);
     });
 });
+
+// 인쇄하거나 PDF로 저장할 때는 접어 둔 상세 설명을 모두 펼친다.
+addEventListener('beforeprint', () => document.querySelectorAll('details.more').forEach(d => { d.open = true; }));

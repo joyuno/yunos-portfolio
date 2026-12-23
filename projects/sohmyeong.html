@@ -14,8 +14,8 @@
         <div class="container nav-inner">
             <a href="../index.html" class="nav-logo">yunho<span>.</span></a>
             <ul class="nav-links">
-                <li><a href="../index.html#career">경력</a></li>
-                <li><a href="../index.html#projects">프로젝트</a></li>
+                <li><a href="../index.html#projects">대표 프로젝트</a></li>
+                <li><a href="../index.html#career">경력·프로젝트</a></li>
                 <li class="nav-optional"><a href="../index.html#skills">기술</a></li>
                 <li><a href="../index.html#contact">연락처</a></li>
                 <li class="nav-optional"><a href="https://joyuno.github.io" target="_blank" rel="noopener noreferrer">블로그</a></li>
@@ -28,16 +28,17 @@
         <div class="container">
             <a href="../index.html#career" class="back-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                경력
+                경력과 다른 프로젝트
             </a>
             <span class="hero-label">테라시스 · 보안 관제 연동 · 멀티테넌트</span>
-            <h1>소명 처리 시스템</h1>
+            <h1>소명 처리 시스템: 여러 기관이 함께 쓰는 보안 소명·결재 플랫폼</h1>
             <p class="subtitle">
-                보안 관제(SIEM)에서 알람이 오면 당사자에게 소명을 받고 다단계 결재와 보고서 발행, 감사 기록까지 한 플랫폼에서 처리하는 멀티테넌트 시스템입니다.
+                보안 관제(SIEM)에서 알람이 오면 당사자에게 소명을 받고 결재와 보고서까지 처리하는 시스템입니다. 저는 팀이 설계한 기관별 데이터 분리를 여러 그룹까지 넓히고 LLM 보고서와 번역, 비동기 작업의 안정성을 맡았습니다.
             </p>
             <div class="project-badges">
                 <span class="badge">2026.04 ~ 현재</span>
-                <span class="badge">풀스택 메인 개발</span>
+                <span class="badge">풀스택 개발</span>
+                <span class="badge">팀 프로젝트</span>
                 <span class="badge">MVP 완성</span>
             </div>
         </div>
@@ -45,28 +46,71 @@
 
     <section class="project-content-section">
         <div class="container">
-            <h2>처리 흐름</h2>
-            <p>알람 하나가 들어와 소명이 끝날 때까지의 순서입니다.</p>
+            <h2>어떤 문제를 풀었나</h2>
+            <p>보안 알람이 뜨면 담당자는 당사자에게 이유를 묻고 답을 받아 결재를 올린 뒤 결과를 보고서로 정리합니다. 이 과정이 메일과 문서로 흩어지면 누가 답했고 어디서 멈췄는지 알기 어렵습니다. 알람 접수부터 감사 기록까지 한곳에서 이어지게 했습니다.</p>
             <ol class="flow">
-                <li><b>알람 수신</b><span>보안 관제 알람을 케이스로 등록하고 자동 분류</span></li>
-                <li><b>소명 요청</b><span>당사자에게 소명 요청 메일을 자동 발송</span></li>
-                <li><b>다단계 결재</b><span>위임과 만료 알림을 포함한 결재 진행</span></li>
-                <li><b>리포트 발행</b><span>자체 호스팅 LLM으로 소명 리포트 작성과 다국어 번역</span></li>
-                <li><b>감사 기록</b><span>모든 상태 변경을 감사 로그로 보존</span></li>
+                <li><b>알람 수신</b><span>보안 관제 알람을 케이스로 등록</span></li>
+                <li><b>소명 요청</b><span>당사자에게 메일 발송</span></li>
+                <li><b>다단계 결재</b><span>위임과 만료 알림 포함</span></li>
+                <li><b>보고서 발행</b><span>자체 호스팅 LLM으로 작성과 번역</span></li>
+                <li><b>감사 기록</b><span>상태 변경을 로그로 보존</span></li>
             </ol>
         </div>
     </section>
 
     <section class="project-content-section">
         <div class="container">
-            <h2>맡은 일</h2>
+            <h2>맡은 범위와 제약</h2>
+            <div class="table-wrap"><table>
+                <thead><tr><th>영역</th><th>직접 한 일</th><th>팀이 했거나 함께 한 일</th></tr></thead>
+                <tbody>
+                    <tr><td>데이터 분리</td><td>기관 트리, 여러 그룹으로의 확장, 쓰기 범위 검사</td><td>테넌트 자동 필터의 첫 설계</td></tr>
+                    <tr><td>LLM</td><td>보고서 문장 생성과 숫자 검사, 소명 분류, 다국어 번역, 보고서 PDF</td><td>-</td></tr>
+                    <tr><td>작업 처리</td><td>시간제한, 멈춘 작업 회수, 중복 알람 처리</td><td>Celery 기본 구성</td></tr>
+                    <tr><td>결재</td><td>자동 소명, 임직원 예외와 위임</td><td>결재 흐름, 상태 기계, 감사 로그</td></tr>
+                    <tr><td>인프라</td><td>-</td><td>DB 이중화, 백업, 배포</td></tr>
+                </tbody>
+            </table></div>
             <ul class="feature-list">
-                <li><strong>멀티테넌트 모델</strong>상위 기관 아래 여러 하위 기관이 있는 조직 구조에 맞춰 테넌트 트리를 만들었습니다. 사용자와 테넌트를 분리해 토큰을 다시 발급하지 않고도 요청 헤더로 테넌트를 바꿀 수 있습니다. 임직원 CSV를 올리면 소속 테넌트로 자동 배정됩니다.</li>
-                <li><strong>소명 워크플로우</strong>자동 분류, 메일 발송, 다단계 결재, 위임, 만료 알림을 구현했습니다. 케이스 상태는 상태 기계를 거쳐서만 바뀌게 해 비정상 전이를 막았습니다.</li>
-                <li><strong>비동기 처리와 중복 차단</strong>메일 발송과 리포트 생성은 Celery로 비동기 처리하고 같은 요청이 두 번 들어오면 409로 막았습니다. LLM 호출 오류는 원인별 HTTP 응답으로 나눠 화면에서 구분되게 했습니다.</li>
-                <li><strong>LLM 리포트와 번역</strong>보안 운영 데이터가 밖으로 나가지 않도록 자체 호스팅 LLM으로 소명 리포트를 발행하고 다국어로 번역합니다. 보고서 PDF는 matplotlib 차트를 넣어 생성합니다.</li>
-                <li><strong>인증과 관리 화면</strong>SSO 로그인과 직급별 역할 자동 매핑, 권한별 대시보드와 예외 정책 관리 화면을 React로 만들었습니다.</li>
-                <li><strong>배포</strong>폐쇄망 서버에 self-hosted runner로 배포하고 Docker Compose와 Nginx HTTPS로 운영 환경을 구성했습니다.</li>
+                <li><strong>기관끼리 데이터가 섞이면 안 됩니다</strong>상위 기관 아래 하위 기관이 여럿이고 관리자마다 볼 수 있는 범위가 다릅니다.</li>
+                <li><strong>데이터를 밖으로 보낼 수 없습니다</strong>보안 운영 데이터라 외부 API 대신 자체 호스팅 LLM을 썼습니다.</li>
+                <li><strong>보고서의 숫자가 틀리면 쓸 수 없습니다</strong>결재와 감사에 쓰는 문서라 모델이 계산한 숫자를 그대로 내보낼 수 없습니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="case-report">
+        <div class="container">
+            <h2>보고서의 숫자는 코드가 검사한다</h2>
+            <p>모델에게 집계를 맡기지 않습니다. 코드가 먼저 숫자를 집계해 근거 목록을 만들고 모델은 그 목록을 인용해 문장만 씁니다. 다 쓴 문장은 코드가 다시 읽어 목록에 없는 숫자를 찾습니다. 늘어난 값에 마이너스 부호를 붙인 경우도 잡습니다.</p>
+            <ol class="flow">
+                <li><b>집계</b><span>코드가 숫자를 계산해 근거 목록 작성</span></li>
+                <li><b>작성</b><span>LLM이 근거만 인용해 문장 작성</span></li>
+                <li><b>대조</b><span>근거에 없는 숫자와 잘못 붙은 마이너스 검사</span></li>
+                <li><b>수정 또는 중단</b><span>한 번 고쳐 쓰고 그래도 남으면 발행 중단</span></li>
+            </ol>
+            <p>틀린 보고서를 내보내는 것보다 발행을 멈추는 쪽을 골랐습니다. 소명 분류도 정해 둔 값만 받고 실패가 많으면 보고서를 만들지 않습니다. 번역은 일부만 성공하면 실패로 처리합니다.</p>
+        </div>
+    </section>
+
+    <section class="project-content-section" id="isolation">
+        <div class="container">
+            <h2>기관별 데이터 분리와 작업 안정성</h2>
+            <p>여러 기관이 한 시스템을 쓰므로 데이터가 섞이지 않는 것과, 오래 걸리는 작업이 다른 작업을 막지 않는 것이 중요했습니다.</p>
+            <ul class="feature-list">
+                <li><strong>기관 범위는 서버가 정합니다</strong>로그인한 사용자가 볼 수 있는 기관 범위를 서버가 정하고 조회할 때 자동으로 조건을 붙입니다. 첫 설계는 팀원이 했고 저는 관리자 한 명이 여러 그룹을 맡는 경우까지 넓히고 쓰기 범위를 읽기와 따로 검사하게 했습니다. 그룹 간 조회와 쓰기, 웹훅 수신, 조직 동기화를 회귀 테스트로 확인합니다.</li>
+                <li><strong>같은 요청은 두 번 처리하지 않습니다</strong>같은 보고서를 다시 신청하면 409로 돌려보내고 DB 유니크 인덱스로 한 번 더 막습니다. 같은 알람이 다시 들어와도 한 건만 남기고 나머지 알람은 계속 받습니다.</li>
+                <li><strong>작업마다 끝나는 시각을 둡니다</strong>보고서와 메일은 Celery로 비동기 처리합니다. 작업과 DB 연결에 시간제한을 두고 정해진 시간을 넘긴 보고서는 회수 작업이 실패로 바꿔 다시 신청할 수 있게 합니다. 보안 관제 시스템에 결과를 돌려주는 요청은 간격을 늘려 가며 다섯 번까지 다시 보냅니다.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="container">
+            <h2>남은 한계</h2>
+            <ul class="feature-list">
+                <li><strong>동시 요청 시험이 부족합니다</strong>중복 신청은 순서대로 보내 막히는 것까지 확인했습니다. 두 요청이 정확히 겹치는 상황은 아직 시험하지 못했습니다.</li>
+                <li><strong>분류와 번역의 정확도를 아직 재지 못했습니다</strong>형식과 숫자는 코드로 검사하지만 내용이 맞는지는 평가셋이 필요합니다. OmniTrace에서 만든 평가 방식을 여기에도 적용하는 것이 다음 과제입니다.</li>
             </ul>
         </div>
     </section>
@@ -78,7 +122,7 @@
                 <div class="tech-group"><h4>백엔드</h4><p>Python · FastAPI · SQLAlchemy · Alembic · Celery</p></div>
                 <div class="tech-group"><h4>프론트엔드</h4><p>React · TypeScript · Ant Design · TanStack Query · Zustand</p></div>
                 <div class="tech-group"><h4>데이터</h4><p>PostgreSQL · Redis</p></div>
-                <div class="tech-group"><h4>AI · 인증</h4><p>자체 호스팅 LLM · SSO</p></div>
+                <div class="tech-group"><h4>AI</h4><p>자체 호스팅 LLM</p></div>
                 <div class="tech-group"><h4>운영</h4><p>Docker Compose · Nginx · GitHub Actions(self-hosted)</p></div>
             </div>
         </div>
