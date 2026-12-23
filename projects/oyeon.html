@@ -32,7 +32,7 @@
             </a>
             <span class="hero-label">Personal · AI Product · Mobile</span>
             <h1>오연(五緣) — 사주 기반 1일 1매칭 소개팅 앱</h1>
-            <p class="subtitle">매일 오후 5~6시, 사주 궁합이 가장 좋은 단 한 명을 추천합니다. 궁합은 겉/속/성격 3축으로 보고 LLM이 자연어로 해설합니다. Flutter 단일 코드베이스로 iOS·Android·Web을 동시에 지원합니다. UI에는 먹·한지·인장 모티프를 썼습니다. 앱 출시에 앞서 같은 사주 엔진으로 웹 궁합 서비스 oyeon.app을 열어 운영하고 있습니다.</p>
+            <p class="subtitle">매일 오후 5~6시, 사주 궁합이 가장 좋은 단 한 명을 추천합니다. 궁합은 겉/속/성격 3축으로 보고 LLM이 자연어로 해설합니다. Flutter 단일 코드베이스로 iOS·Android·Web을 동시에 지원합니다. UI는 한지 바탕에 먹색 글자, 붉은 실 매듭을 모티프로 썼습니다. 앱 출시에 앞서 같은 사주 엔진으로 웹 궁합 서비스 oyeon.app을 열어 운영하고 있습니다.</p>
             <div class="project-badges">
                 <span class="badge">2026.04 ~ 현재</span>
                 <span class="badge">Flutter Multi-platform</span>
@@ -100,62 +100,70 @@
         <div class="container">
             <h2>UI / Design Handoff</h2>
             <p>
-                한지 크림, 먹빛, 단청 주홍, 금 4색과 데이터 시각화 전용 오행 5색, 緣 인장 모티프로 디자인 시스템을 구성했습니다.
-                타이포는 Pretendard와 Nanum Myeongjo를 씁니다. 40개 화면을 모두 실제 앱에서 캡처해 12쪽 핸드오프 문서(v2.0)로 정리했습니다.
+                한지 바탕(#FBF7F0)에 먹색 글자(#151210)를 쓰고 강조색은 붉은 실(#B8322C) 하나만 둡니다. 붉은 실은 진행 표시, 두 사람을 잇는 선, 주요 버튼처럼 '이어짐'을 뜻하는 곳에만 쓰고 오행 파스텔 5색은 만세력 여덟 글자에만 깝니다.
+                제목과 숫자는 Noto Serif KR, 안내 글은 Noto Sans KR로 쓰고 캐릭터와 이모지는 넣지 않았습니다. 글자 대비는 모두 4.5:1 이상이며 기기에서 '동작 줄이기'를 켜면 모션을 끕니다. 회원이 보는 37개 화면을 14쪽 화면 흐름 문서로 정리했습니다.
             </p>
             <div class="screenshot-gallery">
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-01.png" alt="UI/UX 기획안 01쪽: 표지" class="lightbox-img">
-                    <figcaption><strong>표지</strong> — 대표 화면 4장과 목차</figcaption>
+                    <img src="../assets/oyeon/b-01.png" alt="오연 앱 B안 화면 흐름 01쪽: 표지" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>표지</strong> — 회원이 보는 37개 화면, 예시 데이터 안내</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-02.png" alt="UI/UX 기획안 02쪽: 유저 플로우" class="lightbox-img">
-                    <figcaption><strong>유저 플로우</strong> — 진입부터 대화까지, 결제 분기와 병합</figcaption>
+                    <img src="../assets/oyeon/b-02.png" alt="오연 앱 B안 화면 흐름 02쪽: 공통 규칙" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>공통 규칙</strong> — 색, 오행 파스텔, 글꼴, 붉은 실이 그려지는 모션</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-03.png" alt="UI/UX 기획안 03쪽: 화면: 진입" class="lightbox-img">
-                    <figcaption><strong>화면: 진입</strong> — 스플래시, 로그인, 본인 인증, 약관 8개 화면</figcaption>
+                    <img src="../assets/oyeon/b-03.png" alt="오연 앱 B안 화면 흐름 03쪽: 시작·가입" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>시작·가입</strong> — 스플래시, 소개, 로그인, 이메일 가입</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-04.png" alt="UI/UX 기획안 04쪽: 화면: 온보딩" class="lightbox-img">
-                    <figcaption><strong>화면: 온보딩</strong> — 기본정보, 성격 테스트, 지역 선택 5개 화면</figcaption>
+                    <img src="../assets/oyeon/b-04.png" alt="오연 앱 B안 화면 흐름 04쪽: 본인인증" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>본인인증</strong> — PASS 본인인증, 인증 취소, 약관 동의와 보기</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-05.png" alt="UI/UX 기획안 05쪽: 화면: 매칭" class="lightbox-img">
-                    <figcaption><strong>화면: 매칭</strong> — 오늘의 인연, 상호 매칭, 상대 프로필 6개 화면</figcaption>
+                    <img src="../assets/oyeon/b-05.png" alt="오연 앱 B안 화면 흐름 05쪽: 온보딩" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>온보딩</strong> — 기본 정보, 선호도, 프로필 사진, 지역 설정</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-06.png" alt="UI/UX 기획안 06쪽: 화면: 궁합·결제·채팅" class="lightbox-img">
-                    <figcaption><strong>화면: 궁합·결제·채팅</strong> — 잠금과 해제, 리포트 본문, 채팅방</figcaption>
+                    <img src="../assets/oyeon/b-06.png" alt="오연 앱 B안 화면 흐름 06쪽: 온보딩 결과" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>온보딩 결과</strong> — 지역 선택, 내 사주팔자 결과</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-07.png" alt="UI/UX 기획안 07쪽: 화면: 사주·운세·궁합 도구" class="lightbox-img">
-                    <figcaption><strong>화면: 사주·운세·궁합 도구</strong> — 내 사주팔자, 대운, 오늘의 운세, 직접 계산</figcaption>
+                    <img src="../assets/oyeon/b-07.png" alt="오연 앱 B안 화면 흐름 07쪽: 오늘의 인연" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>오늘의 인연</strong> — 도착 전 대기, 오늘의 인연, 좋아요 목록, 상대 프로필</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-08.png" alt="UI/UX 기획안 08쪽: 화면: 프로필·안전" class="lightbox-img">
-                    <figcaption><strong>화면: 프로필·안전</strong> — 프로필 편집, 사진 앨범, 본인 사진 인증, 신고, 연락처 차단</figcaption>
+                    <img src="../assets/oyeon/b-08.png" alt="오연 앱 B안 화면 흐름 08쪽: 매칭 설정" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>매칭 설정</strong> — 신고하기, 매칭 선호도</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-09.png" alt="UI/UX 기획안 09쪽: 관리자·화면 인벤토리" class="lightbox-img">
-                    <figcaption><strong>관리자·화면 인벤토리</strong> — 관리자 2개 화면, 40개 화면 목록, 내비게이션 맵</figcaption>
+                    <img src="../assets/oyeon/b-09.png" alt="오연 앱 B안 화면 흐름 09쪽: 궁합 열기" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>궁합 열기</strong> — 궁합 상세, 결제, 풀이, 공유 카드</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-10.png" alt="UI/UX 기획안 10쪽: 결제 모델" class="lightbox-img">
-                    <figcaption><strong>결제 모델</strong> — 단건 ₩1,900과 2차 ₩900, 누가 무엇을 볼 수 있는지 정리한 상태표</figcaption>
+                    <img src="../assets/oyeon/b-10.png" alt="오연 앱 B안 화면 흐름 10쪽: 궁합 탭" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>궁합 탭</strong> — 내 궁합 유형, 직접 계산</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-11.png" alt="UI/UX 기획안 11쪽: 신뢰·안전" class="lightbox-img">
-                    <figcaption><strong>신뢰·안전</strong> — 안전장치 10종, 개인정보 수집·보관·파기, 위험별 대응</figcaption>
+                    <img src="../assets/oyeon/b-11.png" alt="오연 앱 B안 화면 흐름 11쪽: 채팅" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>채팅</strong> — 채팅 목록, 결제 전 채팅방, 채팅방</figcaption>
                 </figure>
                 <figure class="screenshot-item">
-                    <img src="../assets/oyeon/page-12.png" alt="UI/UX 기획안 12쪽: 디자인 시스템" class="lightbox-img">
-                    <figcaption><strong>디자인 시스템</strong> — 컬러, 오행, 타이포, 緣 인장, 간격과 모션, 카피 톤</figcaption>
+                    <img src="../assets/oyeon/b-12.png" alt="오연 앱 B안 화면 흐름 12쪽: 내 사주와 운세" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>내 사주와 운세</strong> — 내 사주 탭, 운세</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/oyeon/b-13.png" alt="오연 앱 B안 화면 흐름 13쪽: 프로필" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>프로필</strong> — 프로필 탭, 프로필 편집, 성격 문답, 사진 관리</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="../assets/oyeon/b-14.png" alt="오연 앱 B안 화면 흐름 14쪽: 안전" class="lightbox-img" loading="lazy">
+                    <figcaption><strong>안전</strong> — 본인 사진 인증, 연락처 차단</figcaption>
                 </figure>
             </div>
             <p style="margin-top: 1.5rem;">
-                <a href="../assets/oyeon/oyeon_uiux_v2.pdf" target="_blank" class="project-link">
-                    UI/UX 기획안 PDF 보기
+                <a href="../assets/oyeon/oyeon_app_b.pdf" target="_blank" class="project-link">
+                    화면 흐름 PDF 보기
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
             </p>
