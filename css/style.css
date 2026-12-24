@@ -187,9 +187,9 @@ img { max-width: 100%; display: block; }
 .proof li + li { border-left: 1px solid var(--rule); }
 .proof a { display: block; height: 100%; padding: 18px 20px 6px 0; }
 .proof li + li a { padding-left: 20px; }
-.proof strong { display: block; font-size: 30px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
-.proof span { display: block; margin-top: 6px; font-size: var(--fs-sm); font-weight: 500; line-height: 1.55; }
-.proof small { display: block; margin-top: 8px; font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.6; }
+.proof strong { display: block; font-size: var(--fs-lg); font-weight: 700; letter-spacing: -0.01em; line-height: 1.45; word-break: keep-all; }
+.proof span { display: block; margin-top: 10px; font-size: var(--fs-sm); line-height: 1.6; word-break: keep-all; }
+.proof small { display: block; margin-top: 12px; font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.6; }
 .proof a:hover strong { color: var(--work); }
 
 @media (max-width: 640px) {
