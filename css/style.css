@@ -183,7 +183,7 @@ img { max-width: 100%; display: block; }
 /* ===== Home: proof (each figure links to how it was measured) ===== */
 .proof { margin-top: 44px; }
 .proof h2 { font-size: var(--fs-md); font-weight: 600; margin-bottom: 10px; }
-.proof ul { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; border-top: 2px solid var(--ink); }
+.proof ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; border-top: 2px solid var(--ink); }
 .proof li + li { border-left: 1px solid var(--rule); }
 .proof a { display: block; height: 100%; padding: 18px 20px 6px 0; }
 .proof li + li a { padding-left: 20px; }
